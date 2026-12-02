@@ -1,6 +1,6 @@
 #pragma once
 /* rob run offsets
-   dumped: 2026-11-20 17:14
+   dumped: 2026-11-23 17:15
    dumper: Il2CppDumper 3.2.1
 */
 #include <cstdint>
@@ -63,9 +63,9 @@ namespace off {
     constexpr std::uintptr_t shot_cur_z_auto = 0xA86FDA;
     constexpr std::uintptr_t shot_prev_xy_auto = 0xA86FE3;
     constexpr std::uintptr_t shot_prev_z_auto = 0xA86FEC;
-    constexpr std::uintptr_t spread_fn = 0x4361000; // ApplySpreadToShotDirection
-    constexpr std::uintptr_t spread_mul_x = 0x4361194; // ApplySpreadToShotDirection, sx *= spread
-    constexpr std::uintptr_t spread_mul_y = 0x43611C2; // sy *= spread
+    constexpr std::uintptr_t spread_fn = 0x4361190; // ApplySpreadToShotDirection
+    constexpr std::uintptr_t spread_mul_x = 0x4361324; // ApplySpreadToShotDirection, sx *= spread
+    constexpr std::uintptr_t spread_mul_y = 0x4361352; // sy *= spread
     constexpr std::uintptr_t recoil_upd = 0xB248D0; // SpriteRecoilModelUpdater.Update
 
     constexpr std::uintptr_t cam_pos = 0x10;
@@ -303,29 +303,29 @@ namespace off {
     constexpr std::uintptr_t cust_bald_mat = 0x98;
     constexpr std::uintptr_t cust_bristle_mat = 0xA0;
     constexpr std::uintptr_t cust_brows_mat = 0x78;
-    constexpr std::uintptr_t rend_get_mats = 0x626D900; // Renderer.get_materials
-    constexpr std::uintptr_t rend_set_mats = 0x626FF30; // Renderer.set_materials
-    constexpr std::uintptr_t rend_set_shared = 0x626E700; // Renderer.set_sharedMaterial
-    constexpr std::uintptr_t mat_set_color = 0x628F580; // Material.set_color
-    constexpr std::uintptr_t mat_set_shader = 0x628FEC0; // Material.set_shader
-    constexpr std::uintptr_t shader_find = 0x6272B90; // Shader.Find
-    constexpr std::uintptr_t mat_get_shader = 0x628F4C0; // Material.get_shader
-    constexpr std::uintptr_t mat_set_int = 0x628C480; // Material.SetInt
-    constexpr std::uintptr_t mat_set_color_name = 0x628B5B0; // Material.SetColor
-    constexpr std::uintptr_t rend_bounds = 0x626ECB0; // Renderer.get_bounds
-    constexpr std::uintptr_t rend_enabled = 0x626ED90; // Renderer.get_enabled
-    constexpr std::uintptr_t skin_bake = 0x62A5BD0; // SkinnedMeshRenderer.BakeMesh
-    constexpr std::uintptr_t skin_root = 0x62A6830; // SkinnedMeshRenderer.get_rootBone
-    constexpr std::uintptr_t mesh_ctor = 0x62A3A30; // Mesh.ctor
-    constexpr std::uintptr_t mesh_readable = 0x62A4230; // Mesh.get_isReadable
-    constexpr std::uintptr_t mesh_vcount = 0x62A4890; // Mesh.get_vertexCount
-    constexpr std::uintptr_t mesh_vstride = 0x629A7C0; // Mesh.GetVertexBufferStride
-    constexpr std::uintptr_t mesh_vptr = 0x62980E0; // Mesh.GetNativeVertexBufferPtr
-    constexpr std::uintptr_t mesh_iptr = 0x6298020; // Mesh.GetNativeIndexBufferPtr
-    constexpr std::uintptr_t mesh_iformat = 0x62A40F0; // Mesh.get_indexFormat
-    constexpr std::uintptr_t mesh_icount = 0x62963A0; // Mesh.GetIndexCount
-    constexpr std::uintptr_t comp_transform = 0x62D9AE0; // Component.get_transform
-    constexpr std::uintptr_t trs_matrix = 0x632C350; // Transform.get_localToWorldMatrix
+    constexpr std::uintptr_t rend_get_mats = 0x626DD10; // Renderer.get_materials
+    constexpr std::uintptr_t rend_set_mats = 0x6270340; // Renderer.set_materials
+    constexpr std::uintptr_t rend_set_shared = 0x626EB10; // Renderer.set_sharedMaterial
+    constexpr std::uintptr_t mat_set_color = 0x628F990; // Material.set_color
+    constexpr std::uintptr_t mat_set_shader = 0x62902D0; // Material.set_shader
+    constexpr std::uintptr_t shader_find = 0x6272FA0; // Shader.Find
+    constexpr std::uintptr_t mat_get_shader = 0x628F8D0; // Material.get_shader
+    constexpr std::uintptr_t mat_set_int = 0x628C890; // Material.SetInt
+    constexpr std::uintptr_t mat_set_color_name = 0x628B9C0; // Material.SetColor
+    constexpr std::uintptr_t rend_bounds = 0x626F0C0; // Renderer.get_bounds
+    constexpr std::uintptr_t rend_enabled = 0x626F1A0; // Renderer.get_enabled
+    constexpr std::uintptr_t skin_bake = 0x62A5FE0; // SkinnedMeshRenderer.BakeMesh
+    constexpr std::uintptr_t skin_root = 0x62A6C40; // SkinnedMeshRenderer.get_rootBone
+    constexpr std::uintptr_t mesh_ctor = 0x62A3E40; // Mesh.ctor
+    constexpr std::uintptr_t mesh_readable = 0x62A4640; // Mesh.get_isReadable
+    constexpr std::uintptr_t mesh_vcount = 0x62A4CA0; // Mesh.get_vertexCount
+    constexpr std::uintptr_t mesh_vstride = 0x629ABD0; // Mesh.GetVertexBufferStride
+    constexpr std::uintptr_t mesh_vptr = 0x62984F0; // Mesh.GetNativeVertexBufferPtr
+    constexpr std::uintptr_t mesh_iptr = 0x6298430; // Mesh.GetNativeIndexBufferPtr
+    constexpr std::uintptr_t mesh_iformat = 0x62A4500; // Mesh.get_indexFormat
+    constexpr std::uintptr_t mesh_icount = 0x62967B0; // Mesh.GetIndexCount
+    constexpr std::uintptr_t comp_transform = 0x62D9EF0; // Component.get_transform
+    constexpr std::uintptr_t trs_matrix = 0x632C760; // Transform.get_localToWorldMatrix
 }
 
 namespace bone {
@@ -349,8 +349,8 @@ namespace il2 {
 namespace cham {
     constexpr std::uintptr_t cham_ti = 0x81E4AF0; // RenderingUtils
     constexpr std::uintptr_t cham_mat = 0x88; // RenderingUtils.s_ErrorMaterial
-    constexpr std::uintptr_t cham_ctor = 0x628E7F0; // Material.ctor(Shader)
-    constexpr std::uintptr_t cham_shared = 0x626E700; // Renderer.set_sharedMaterial
+    constexpr std::uintptr_t cham_ctor = 0x628EC00; // Material.ctor(Shader)
+    constexpr std::uintptr_t cham_shared = 0x626EB10; // Renderer.set_sharedMaterial
     constexpr std::uintptr_t cham_beard = 0x10; // LodCharacterView._beard
     constexpr std::uintptr_t cham_bald_r = 0x58; // LodCharacterView.BaldRenderer
     constexpr std::uintptr_t cham_bristle_r = 0x70; // LodCharacterView.BristleRenderer
@@ -358,7 +358,7 @@ namespace cham {
     constexpr std::uintptr_t cham_custom = 0x36424F0; // CharacterCustomizationView.Customize
     constexpr std::uintptr_t cham_model = 0xD8;
     constexpr std::uintptr_t cham_color = 0xD0;
-    constexpr std::uintptr_t cham_queue = 0x628FDC0; // Material.set_renderQueue
+    constexpr std::uintptr_t cham_queue = 0x62901D0; // Material.set_renderQueue
     constexpr std::uintptr_t cham_mat_ti = 0x81DBB40;
     constexpr std::uintptr_t cham_skin_ti = 0x82521A0;
     constexpr std::uintptr_t cham_mesh_ti = 0x81E43F8;

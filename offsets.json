@@ -1,6 +1,6 @@
 {
     "Game":  "Rob Run",
-    "Dumped At":  "2026-11-20 17:14",
+    "Dumped At":  "2026-11-23 17:15",
     "Dumped With":  "Il2CppDumper",
     "Dumper Version":  "3.2.1",
     "Total Offsets":  330,
@@ -230,15 +230,15 @@
                                              "note":  ""
                                          },
                     "spread_fn":  {
-                                      "value":  "0x4361000",
+                                      "value":  "0x4361190",
                                       "note":  "ApplySpreadToShotDirection"
                                   },
                     "spread_mul_x":  {
-                                         "value":  "0x4361194",
+                                         "value":  "0x4361324",
                                          "note":  "ApplySpreadToShotDirection, sx *= spread"
                                      },
                     "spread_mul_y":  {
-                                         "value":  "0x43611C2",
+                                         "value":  "0x4361352",
                                          "note":  "sy *= spread"
                                      },
                     "recoil_upd":  {
@@ -1118,95 +1118,95 @@
                                            "note":  ""
                                        },
                     "rend_get_mats":  {
-                                          "value":  "0x626D900",
+                                          "value":  "0x626DD10",
                                           "note":  "Renderer.get_materials"
                                       },
                     "rend_set_mats":  {
-                                          "value":  "0x626FF30",
+                                          "value":  "0x6270340",
                                           "note":  "Renderer.set_materials"
                                       },
                     "rend_set_shared":  {
-                                            "value":  "0x626E700",
+                                            "value":  "0x626EB10",
                                             "note":  "Renderer.set_sharedMaterial"
                                         },
                     "mat_set_color":  {
-                                          "value":  "0x628F580",
+                                          "value":  "0x628F990",
                                           "note":  "Material.set_color"
                                       },
                     "mat_set_shader":  {
-                                           "value":  "0x628FEC0",
+                                           "value":  "0x62902D0",
                                            "note":  "Material.set_shader"
                                        },
                     "shader_find":  {
-                                        "value":  "0x6272B90",
+                                        "value":  "0x6272FA0",
                                         "note":  "Shader.Find"
                                     },
                     "mat_get_shader":  {
-                                           "value":  "0x628F4C0",
+                                           "value":  "0x628F8D0",
                                            "note":  "Material.get_shader"
                                        },
                     "mat_set_int":  {
-                                        "value":  "0x628C480",
+                                        "value":  "0x628C890",
                                         "note":  "Material.SetInt"
                                     },
                     "mat_set_color_name":  {
-                                               "value":  "0x628B5B0",
+                                               "value":  "0x628B9C0",
                                                "note":  "Material.SetColor"
                                            },
                     "rend_bounds":  {
-                                        "value":  "0x626ECB0",
+                                        "value":  "0x626F0C0",
                                         "note":  "Renderer.get_bounds"
                                     },
                     "rend_enabled":  {
-                                         "value":  "0x626ED90",
+                                         "value":  "0x626F1A0",
                                          "note":  "Renderer.get_enabled"
                                      },
                     "skin_bake":  {
-                                      "value":  "0x62A5BD0",
+                                      "value":  "0x62A5FE0",
                                       "note":  "SkinnedMeshRenderer.BakeMesh"
                                   },
                     "skin_root":  {
-                                      "value":  "0x62A6830",
+                                      "value":  "0x62A6C40",
                                       "note":  "SkinnedMeshRenderer.get_rootBone"
                                   },
                     "mesh_ctor":  {
-                                      "value":  "0x62A3A30",
+                                      "value":  "0x62A3E40",
                                       "note":  "Mesh.ctor"
                                   },
                     "mesh_readable":  {
-                                          "value":  "0x62A4230",
+                                          "value":  "0x62A4640",
                                           "note":  "Mesh.get_isReadable"
                                       },
                     "mesh_vcount":  {
-                                        "value":  "0x62A4890",
+                                        "value":  "0x62A4CA0",
                                         "note":  "Mesh.get_vertexCount"
                                     },
                     "mesh_vstride":  {
-                                         "value":  "0x629A7C0",
+                                         "value":  "0x629ABD0",
                                          "note":  "Mesh.GetVertexBufferStride"
                                      },
                     "mesh_vptr":  {
-                                      "value":  "0x62980E0",
+                                      "value":  "0x62984F0",
                                       "note":  "Mesh.GetNativeVertexBufferPtr"
                                   },
                     "mesh_iptr":  {
-                                      "value":  "0x6298020",
+                                      "value":  "0x6298430",
                                       "note":  "Mesh.GetNativeIndexBufferPtr"
                                   },
                     "mesh_iformat":  {
-                                         "value":  "0x62A40F0",
+                                         "value":  "0x62A4500",
                                          "note":  "Mesh.get_indexFormat"
                                      },
                     "mesh_icount":  {
-                                        "value":  "0x62963A0",
+                                        "value":  "0x62967B0",
                                         "note":  "Mesh.GetIndexCount"
                                     },
                     "comp_transform":  {
-                                           "value":  "0x62D9AE0",
+                                           "value":  "0x62D9EF0",
                                            "note":  "Component.get_transform"
                                        },
                     "trs_matrix":  {
-                                       "value":  "0x632C350",
+                                       "value":  "0x632C760",
                                        "note":  "Transform.get_localToWorldMatrix"
                                    },
                     "head_pos":  {
@@ -1266,11 +1266,11 @@
                                      "note":  "RenderingUtils.s_ErrorMaterial"
                                  },
                     "cham_ctor":  {
-                                      "value":  "0x628E7F0",
+                                      "value":  "0x628EC00",
                                       "note":  "Material.ctor(Shader)"
                                   },
                     "cham_shared":  {
-                                        "value":  "0x626E700",
+                                        "value":  "0x626EB10",
                                         "note":  "Renderer.set_sharedMaterial"
                                     },
                     "cham_beard":  {
@@ -1302,7 +1302,7 @@
                                        "note":  ""
                                    },
                     "cham_queue":  {
-                                       "value":  "0x628FDC0",
+                                       "value":  "0x62901D0",
                                        "note":  "Material.set_renderQueue"
                                    },
                     "cham_mat_ti":  {
