@@ -1,1329 +1,2717 @@
 {
-    "Game":  "Rob Run",
-    "Dumped At":  "2026-11-23 17:15",
-    "Dumped With":  "Il2CppDumper",
-    "Dumper Version":  "3.2.1",
-    "Total Offsets":  330,
-    "Offsets":  {
-                    "battle_model_ti":  {
-                                            "value":  "136615656",
-                                            "note":  ""
-                                        },
-                    "battle_entities":  {
-                                            "value":  "0x90",
-                                            "note":  ""
-                                        },
-                    "battle_camera":  {
-                                          "value":  "0x358",
-                                          "note":  ""
-                                      },
-                    "battle_input":  {
-                                         "value":  "0x50",
-                                         "note":  ""
-                                     },
-                    "battle_party":  {
-                                         "value":  "0x448",
-                                         "note":  ""
-                                     },
-                    "battle_loc":  {
-                                       "value":  "0x508",
-                                       "note":  ""
-                                   },
-                    "loc_desc":  {
-                                     "value":  "0x10",
-                                     "note":  ""
-                                 },
-                    "loc_sector":  {
-                                       "value":  "0x18",
-                                       "note":  ""
-                                   },
-                    "party_list":  {
-                                       "value":  "0x18",
-                                       "note":  ""
-                                   },
-                    "party_by_ent":  {
-                                         "value":  "0x18",
-                                         "note":  ""
-                                     },
-                    "party_members":  {
-                                          "value":  "0x18",
-                                          "note":  ""
-                                      },
-                    "global_party":  {
-                                         "value":  "0xC8",
-                                         "note":  ""
-                                     },
-                    "ui_party_members":  {
-                                             "value":  "0x38",
-                                             "note":  ""
-                                         },
-                    "battle_slots":  {
-                                         "value":  "0x248",
-                                         "note":  ""
-                                     },
-                    "slot_by_ent":  {
-                                        "value":  "0x18",
-                                        "note":  ""
-                                    },
-                    "char_private":  {
-                                         "value":  "0x10",
-                                         "note":  "BattleCharacterModel.PrivateModel"
-                                     },
-                    "priv_ctrl":  {
-                                      "value":  "0x2D8",
-                                      "note":  ""
-                                  },
-                    "private_random":  {
-                                           "value":  "0x218",
-                                           "note":  "BattleCharacterPrivateModel.Random"
-                                       },
-                    "private_spread":  {
-                                           "value":  "0x220",
-                                           "note":  "BattleCharacterPrivateModel.WeaponSpreadArgsModel"
-                                       },
-                    "random_seed":  {
-                                        "value":  "0x10",
-                                        "note":  "RandomModel._seed"
-                                    },
-                    "spread_radius":  {
-                                          "value":  "0x14",
-                                          "note":  "WeaponSpreadArgsModel.Spread"
-                                      },
-                    "spread_off_x":  {
-                                         "value":  "0x20",
-                                         "note":  "WeaponSpreadArgsModel.ShotSpreadOffsetX"
-                                     },
-                    "spread_off_y":  {
-                                         "value":  "0x24",
-                                         "note":  "WeaponSpreadArgsModel.ShotSpreadOffsetY"
-                                     },
-                    "spread_state":  {
-                                         "value":  "0x18",
-                                         "note":  "WeaponSpreadArgsModel.StateSpread"
-                                     },
-                    "state_min":  {
-                                      "value":  "0x10",
-                                      "note":  "WeaponStateSpread.Min"
-                                  },
-                    "state_max":  {
-                                      "value":  "0x14",
-                                      "note":  "WeaponStateSpread.Max"
-                                  },
-                    "item_weapon_fn":  {
-                                           "value":  "0x50",
-                                           "note":  "InventoryItemDescription.WeaponFunc"
-                                       },
-                    "weapon_spread_fn":  {
-                                             "value":  "0x70",
-                                             "note":  "WeaponDescription.SpreadFunc"
-                                         },
-                    "spread_value":  {
-                                         "value":  "0x20",
-                                         "note":  "WeaponSpreadDescription.Value"
-                                     },
-                    "shot_inc":  {
-                                     "value":  "0x40",
-                                     "note":  "WeaponSpread.ShotInc"
-                                 },
-                    "tick_dec":  {
-                                     "value":  "0x44",
-                                     "note":  "WeaponSpread.TickDec"
-                                 },
-                    "char_shot_args":  {
-                                           "value":  "0xF8",
-                                           "note":  "BattleCharacterModel.ShotArgsModel"
-                                       },
-                    "shot_args_pos":  {
-                                          "value":  "0x10",
-                                          "note":  "ShotArgsModel._position"
-                                      },
-                    "shot_args_dir":  {
-                                          "value":  "0x18",
-                                          "note":  "ShotArgsModel._direction"
-                                      },
-                    "char_shot_interp":  {
-                                             "value":  "0x108",
-                                             "note":  "BattleCharacterModel.ShotInterpolationModel"
-                                         },
-                    "interp_pos":  {
-                                       "value":  "0x10",
-                                       "note":  "ShotInterpolationModel._transform"
-                                   },
-                    "interp_look":  {
-                                        "value":  "0x1C",
-                                        "note":  "ShotInterpolationModel._lookDirection"
-                                    },
-                    "weapon_descs_ti":  {
-                                            "value":  "136442720",
-                                            "note":  "WeaponDescriptions TypeInfo"
-                                        },
-                    "weapon_shot_cd":  {
-                                           "value":  "0x20",
-                                           "note":  "WeaponDescription.ShotCooldown"
-                                       },
-                    "battle_shot_auto":  {
-                                             "value":  "0x1F8",
-                                             "note":  ""
-                                         },
-                    "battle_shot_single":  {
-                                               "value":  "0x200",
-                                               "note":  ""
-                                           },
-                    "shot_look":  {
-                                      "value":  "0x20",
-                                      "note":  ""
-                                  },
-                    "input_look":  {
-                                       "value":  "0x18",
-                                       "note":  "BattleInputModel._lookDirection, yaw and pitch in radians"
-                                   },
-                    "input_look_changed":  {
-                                               "value":  "0x32",
-                                               "note":  ""
-                                           },
-                    "input_shot_look":  {
-                                            "value":  "0x38",
-                                            "note":  ""
-                                        },
-                    "look_skip":  {
-                                      "value":  "0xA95BE6",
-                                      "note":  ""
-                                  },
-                    "shot_store_manual":  {
-                                              "value":  "0xA95D4D",
-                                              "note":  ""
-                                          },
-                    "shot_store_auto":  {
-                                            "value":  "0xA87017",
-                                            "note":  ""
-                                        },
-                    "shot_cur_xy_manual":  {
-                                               "value":  "0xA95D10",
-                                               "note":  ""
-                                           },
-                    "shot_cur_z_manual":  {
-                                              "value":  "0xA95D19",
-                                              "note":  ""
-                                          },
-                    "shot_prev_xy_manual":  {
-                                                "value":  "0xA95D22",
-                                                "note":  ""
-                                            },
-                    "shot_prev_z_manual":  {
-                                               "value":  "0xA95D2B",
-                                               "note":  ""
-                                           },
-                    "shot_cur_xy_auto":  {
-                                             "value":  "0xA86FD1",
-                                             "note":  ""
-                                         },
-                    "shot_cur_z_auto":  {
-                                            "value":  "0xA86FDA",
-                                            "note":  ""
-                                        },
-                    "shot_prev_xy_auto":  {
-                                              "value":  "0xA86FE3",
-                                              "note":  ""
-                                          },
-                    "shot_prev_z_auto":  {
-                                             "value":  "0xA86FEC",
-                                             "note":  ""
-                                         },
-                    "spread_fn":  {
-                                      "value":  "0x4361190",
-                                      "note":  "ApplySpreadToShotDirection"
-                                  },
-                    "spread_mul_x":  {
-                                         "value":  "0x4361324",
-                                         "note":  "ApplySpreadToShotDirection, sx *= spread"
-                                     },
-                    "spread_mul_y":  {
-                                         "value":  "0x4361352",
-                                         "note":  "sy *= spread"
-                                     },
-                    "recoil_upd":  {
-                                       "value":  "0xB248D0",
-                                       "note":  "SpriteRecoilModelUpdater.Update"
-                                   },
-                    "cam_pos":  {
-                                    "value":  "0x10",
-                                    "note":  ""
-                                },
-                    "cam_fwd":  {
-                                    "value":  "0x3C",
-                                    "note":  ""
-                                },
-                    "cam_right":  {
-                                      "value":  "0x48",
-                                      "note":  ""
-                                  },
-                    "cam_up":  {
-                                   "value":  "0x54",
-                                   "note":  ""
-                               },
-                    "world_entities":  {
-                                           "value":  "0x60",
-                                           "note":  ""
-                                       },
-                    "player":  {
-                                   "value":  "0xD0",
-                                   "note":  ""
-                               },
-                    "battle_characters":  {
-                                              "value":  "0x18",
-                                              "note":  ""
-                                          },
-                    "player_server":  {
-                                          "value":  "0x20",
-                                          "note":  ""
-                                      },
-                    "dict_entries":  {
-                                         "value":  "0x18",
-                                         "note":  ""
-                                     },
-                    "entry_key":  {
-                                      "value":  "8",
-                                      "note":  ""
-                                  },
-                    "entry_value":  {
-                                        "value":  "16",
-                                        "note":  ""
-                                    },
-                    "entry_size":  {
-                                       "value":  "24",
-                                       "note":  ""
-                                   },
-                    "arr_data":  {
-                                     "value":  "0x20",
-                                     "note":  ""
-                                 },
-                    "char_id":  {
-                                    "value":  "0x38",
-                                    "note":  ""
-                                },
-                    "char_data":  {
-                                      "value":  "0x40",
-                                      "note":  ""
-                                  },
-                    "char_cfg":  {
-                                     "value":  "0x48",
-                                     "note":  ""
-                                 },
-                    "data_common":  {
-                                        "value":  "0x20",
-                                        "note":  "BattleCharacterData.CommonData"
-                                    },
-                    "common_role":  {
-                                        "value":  "0x20",
-                                        "note":  "BattleCharacterCommonData.Role"
-                                    },
-                    "cfg_physics":  {
-                                        "value":  "0x18",
-                                        "note":  ""
-                                    },
-                    "stand_len":  {
-                                      "value":  "0x1C",
-                                      "note":  ""
-                                  },
-                    "replicated":  {
-                                       "value":  "0x60",
-                                       "note":  ""
-                                   },
-                    "repl_pos":  {
-                                     "value":  "0x10",
-                                     "note":  ""
-                                 },
-                    "prim_value":  {
-                                       "value":  "0x18",
-                                       "note":  ""
-                                   },
-                    "updater_ti":  {
-                                       "value":  "136601096",
-                                       "note":  ""
-                                   },
-                    "updater_battle":  {
-                                           "value":  "0x70",
-                                           "note":  ""
-                                       },
-                    "updater_global":  {
-                                           "value":  "0x78",
-                                           "note":  ""
-                                       },
-                    "view_updaters":  {
-                                          "value":  "0x38",
-                                          "note":  ""
-                                      },
-                    "view_content":  {
-                                         "value":  "0xA8",
-                                         "note":  ""
-                                     },
-                    "content_value":  {
-                                          "value":  "0x18",
-                                          "note":  ""
-                                      },
-                    "cached_ptr":  {
-                                       "value":  "0x10",
-                                       "note":  ""
-                                   },
-                    "slots":  {
-                                  "value":  "0x248",
-                                  "note":  ""
-                              },
-                    "slot_ents":  {
-                                      "value":  "0x18",
-                                      "note":  ""
-                                  },
-                    "slot_data":  {
-                                      "value":  "0x10",
-                                      "note":  ""
-                                  },
-                    "slot_nick":  {
-                                      "value":  "0x30",
-                                      "note":  ""
-                                  },
-                    "str_len":  {
-                                    "value":  "0x10",
-                                    "note":  ""
-                                },
-                    "str_chars":  {
-                                      "value":  "0x14",
-                                      "note":  ""
-                                  },
-                    "gc_nsects":  {
-                                      "value":  "0x86A7C78",
-                                      "note":  "Boehm GC_n_heap_sects"
-                                  },
-                    "gc_sects":  {
-                                     "value":  "0x8730840",
-                                     "note":  "GC_heap_sects {start, bytes}"
-                                 },
-                    "gc_max_sects":  {
-                                         "value":  "0x14000",
-                                         "note":  ""
-                                     },
-                    "peb_ldr":  {
-                                    "value":  "0x18",
-                                    "note":  ""
-                                },
-                    "ldr_list":  {
-                                     "value":  "0x20",
-                                     "note":  ""
-                                 },
-                    "mod_base":  {
-                                     "value":  "0x20",
-                                     "note":  ""
-                                 },
-                    "mod_size":  {
-                                     "value":  "0x30",
-                                     "note":  ""
-                                 },
-                    "mod_name_len":  {
-                                         "value":  "0x48",
-                                         "note":  ""
-                                     },
-                    "mod_name":  {
-                                     "value":  "0x50",
-                                     "note":  ""
-                                 },
-                    "ents_models":  {
-                                        "value":  "0x50",
-                                        "note":  "BattleEntitiesModel._models"
-                                    },
-                    "entity_client":  {
-                                          "value":  "0x20",
-                                          "note":  "BattleCharacterEntityModel.ClientModel"
-                                      },
-                    "client_set_move":  {
-                                            "value":  "0x30",
-                                            "note":  "CharacterClientModel.SetMovement"
-                                        },
-                    "set_move_x":  {
-                                       "value":  "0x10",
-                                       "note":  "y +0x14, z +0x18, vx +0x1C, vz +0x20, ts +0x28"
-                                   },
-                    "cmcore_ti":  {
-                                      "value":  "136134616",
-                                      "note":  "CinemachineCore TypeInfo"
-                                  },
-                    "il2_statics":  {
-                                        "value":  "0xB8",
-                                        "note":  "Il2CppClass.static_fields"
-                                    },
-                    "cmcore_inst":  {
-                                        "value":  "0x8",
-                                        "note":  "CinemachineCore.sInstance"
-                                    },
-                    "cmcore_brains":  {
-                                          "value":  "0x10",
-                                          "note":  "CinemachineCore.mActiveBrains"
-                                      },
-                    "list_items":  {
-                                       "value":  "0x10",
-                                       "note":  "List\u003cT\u003e._items"
-                                   },
-                    "list_size":  {
-                                      "value":  "0x18",
-                                      "note":  "List\u003cT\u003e._size"
-                                  },
-                    "brain_cam":  {
-                                      "value":  "0x50",
-                                      "note":  "CinemachineBrain.m_OutputCamera"
-                                  },
-                    "cam_fov":  {
-                                    "value":  "0x170",
-                                    "note":  "native Camera m_VerticalFOV"
-                                },
-                    "item_desc_ti":  {
-                                         "value":  "136787784",
-                                         "note":  "InventoryItemDescriptions TypeInfo"
-                                     },
-                    "slot_ti":  {
-                                    "value":  "136803696",
-                                    "note":  "InventorySlot TypeInfo"
-                                },
-                    "desc_type":  {
-                                      "value":  "0x20",
-                                      "note":  ""
-                                  },
-                    "desc_rarity":  {
-                                        "value":  "0x30",
-                                        "note":  ""
-                                    },
-                    "desc_ammo_fn":  {
-                                         "value":  "0x68",
-                                         "note":  ""
-                                     },
-                    "desc_price_fn":  {
-                                          "value":  "0x78",
-                                          "note":  ""
-                                      },
-                    "desc_sell_fn":  {
-                                         "value":  "0x80",
-                                         "note":  ""
-                                     },
-                    "delegate_target":  {
-                                            "value":  "0x20",
-                                            "note":  ""
-                                        },
-                    "enum_list":  {
-                                      "value":  "0x10",
-                                      "note":  ""
-                                  },
-                    "w_containers":  {
-                                         "value":  "0x20",
-                                         "note":  ""
-                                     },
-                    "w_vehicles":  {
-                                       "value":  "0x58",
-                                       "note":  ""
-                                   },
-                    "w_cars":  {
-                                   "value":  "0x60",
-                                   "note":  ""
-                               },
-                    "car_desc":  {
-                                     "value":  "0x78",
-                                     "note":  ""
-                                 },
-                    "w_static_loot":  {
-                                          "value":  "0x98",
-                                          "note":  ""
-                                      },
-                    "w_random_loot":  {
-                                          "value":  "0xA0",
-                                          "note":  ""
-                                      },
-                    "w_cargos":  {
-                                     "value":  "0xC8",
-                                     "note":  ""
-                                 },
-                    "w_safes":  {
-                                    "value":  "0x110",
-                                    "note":  ""
-                                },
-                    "w_container_inv":  {
-                                            "value":  "0x168",
-                                            "note":  ""
-                                        },
-                    "w_grenades":  {
-                                       "value":  "0x1A0",
-                                       "note":  ""
-                                   },
-                    "w_events":  {
-                                     "value":  "0x260",
-                                     "note":  ""
-                                 },
-                    "w_cash":  {
-                                   "value":  "0x268",
-                                   "note":  ""
-                               },
-                    "c_desc":  {
-                                   "value":  "0x18",
-                                   "note":  ""
-                               },
-                    "c_pos":  {
-                                  "value":  "0x28",
-                                  "note":  ""
-                              },
-                    "c_unlock":  {
-                                     "value":  "0x30",
-                                     "note":  ""
-                                 },
-                    "c_empty":  {
-                                    "value":  "0x38",
-                                    "note":  ""
-                                },
-                    "c_drill":  {
-                                    "value":  "0x40",
-                                    "note":  ""
-                                },
-                    "c_inv_id":  {
-                                     "value":  "0x24",
-                                     "note":  ""
-                                 },
-                    "cinv_inventory":  {
-                                           "value":  "0x18",
-                                           "note":  ""
-                                       },
-                    "veh_transform":  {
-                                          "value":  "0x28",
-                                          "note":  ""
-                                      },
-                    "veh_owner":  {
-                                      "value":  "0x40",
-                                      "note":  ""
-                                  },
-                    "veh_role":  {
-                                     "value":  "0x50",
-                                     "note":  ""
-                                 },
-                    "veh_cargo":  {
-                                      "value":  "0xE8",
-                                      "note":  ""
-                                  },
-                    "veh_trunk":  {
-                                      "value":  "0x110",
-                                      "note":  ""
-                                  },
-                    "veh_type":  {
-                                     "value":  "0x118",
-                                     "note":  ""
-                                 },
-                    "veh_unowned":  {
-                                        "value":  "0x90",
-                                        "note":  ""
-                                    },
-                    "veh_rented":  {
-                                       "value":  "0x120",
-                                       "note":  ""
-                                   },
-                    "owner_pub":  {
-                                      "value":  "0x10",
-                                      "note":  ""
-                                  },
-                    "slot_pub":  {
-                                     "value":  "0x28",
-                                     "note":  ""
-                                 },
-                    "item_in_hands":  {
-                                          "value":  "0x170",
-                                          "note":  "BattleCharacterModel.ItemInHandsModel"
-                                      },
-                    "bc_sprint":  {
-                                      "value":  "0x148",
-                                      "note":  ""
-                                  },
-                    "bc_click":  {
-                                     "value":  "0x1C0",
-                                     "note":  "BattleCharacterModel.WeaponClickTickIndex"
-                                 },
-                    "bc_reload":  {
-                                      "value":  "0x158",
-                                      "note":  ""
-                                  },
-                    "bc_crouch":  {
-                                      "value":  "0x160",
-                                      "note":  ""
-                                  },
-                    "bc_armor":  {
-                                     "value":  "0x1B8",
-                                     "note":  ""
-                                 },
-                    "bc_vehicle":  {
-                                       "value":  "0x1C8",
-                                       "note":  ""
-                                   },
-                    "bc_arrest":  {
-                                      "value":  "0x250",
-                                      "note":  ""
-                                  },
-                    "bc_melee":  {
-                                     "value":  "0x288",
-                                     "note":  ""
-                                 },
-                    "bc_knock":  {
-                                     "value":  "0x298",
-                                     "note":  ""
-                                 },
-                    "ko_phase":  {
-                                     "value":  "0x18",
-                                     "note":  ""
-                                 },
-                    "ko_end":  {
-                                   "value":  "0x10",
-                                   "note":  ""
-                               },
-                    "ko_surrender":  {
-                                         "value":  "0x70",
-                                         "note":  ""
-                                     },
-                    "cr_down":  {
-                                    "value":  "0x10",
-                                    "note":  ""
-                                },
-                    "wr_state":  {
-                                     "value":  "0x10",
-                                     "note":  ""
-                                 },
-                    "mel_hit":  {
-                                    "value":  "0x10",
-                                    "note":  ""
-                                },
-                    "inv_ent":  {
-                                    "value":  "0x10",
-                                    "note":  ""
-                                },
-                    "arr_state":  {
-                                      "value":  "0x10",
-                                      "note":  ""
-                                  },
-                    "item_wrap":  {
-                                      "value":  "0x10",
-                                      "note":  "ItemInHandsModel.Current"
-                                  },
-                    "item_data":  {
-                                      "value":  "0x10",
-                                      "note":  "EquipItemModel._data"
-                                  },
-                    "ident_id":  {
-                                     "value":  "0x10",
-                                     "note":  "Identified.Id"
-                                 },
-                    "rdm_models":  {
-                                       "value":  "0x10",
-                                       "note":  "ReadOnlyDictionaryModel._models (generic, dump prints 0x0)"
-                                   },
-                    "dm_value":  {
-                                     "value":  "0x10",
-                                     "note":  "DescriptionModel.Value (generic)"
-                                 },
-                    "pm_data":  {
-                                    "value":  "0x10",
-                                    "note":  "PrimitiveModel._data (generic)"
-                                },
-                    "w_loots":  {
-                                    "value":  "0x38",
-                                    "note":  ""
-                                },
-                    "w_vloots":  {
-                                     "value":  "0x40",
-                                     "note":  ""
-                                 },
-                    "w_vtrunks":  {
-                                      "value":  "0xC0",
-                                      "note":  ""
-                                  },
-                    "w_storage_by_inv":  {
-                                             "value":  "0x3A8",
-                                             "note":  ""
-                                         },
-                    "w_storage_inv":  {
-                                          "value":  "0x130",
-                                          "note":  ""
-                                      },
-                    "w_plot_by_inv":  {
-                                          "value":  "0x3B0",
-                                          "note":  ""
-                                      },
-                    "w_plot_inv":  {
-                                       "value":  "0x138",
-                                       "note":  ""
-                                   },
-                    "w_shelvings":  {
-                                        "value":  "0x148",
-                                        "note":  ""
-                                    },
-                    "w_loot_inv":  {
-                                       "value":  "0x160",
-                                       "note":  ""
-                                   },
-                    "w_vloot_inv":  {
-                                        "value":  "0x170",
-                                        "note":  ""
-                                    },
-                    "w_furn":  {
-                                   "value":  "0x220",
-                                   "note":  ""
-                               },
-                    "w_furn_inv":  {
-                                       "value":  "0x228",
-                                       "note":  ""
-                                   },
-                    "w_bloot":  {
-                                    "value":  "0x238",
-                                    "note":  ""
-                                },
-                    "w_bloot_inv":  {
-                                        "value":  "0x240",
-                                        "note":  ""
-                                    },
-                    "im_slots":  {
-                                     "value":  "0x18",
-                                     "note":  "InventoryModel.Slots"
-                                 },
-                    "ism_item":  {
-                                     "value":  "0x18",
-                                     "note":  "InventorySlotModel.ItemModel"
-                                 },
-                    "isi_data":  {
-                                     "value":  "0x10",
-                                     "note":  "InventorySlotItemModel._data"
-                                 },
-                    "desc_stack":  {
-                                       "value":  "0x34",
-                                       "note":  ""
-                                   },
-                    "desc_dur":  {
-                                     "value":  "0x90",
-                                     "note":  ""
-                                 },
-                    "desc_has_dur":  {
-                                         "value":  "0x94",
-                                         "note":  ""
-                                     },
-                    "ammo_base":  {
-                                      "value":  "0x20",
-                                      "note":  ""
-                                  },
-                    "ammo_mod_fn":  {
-                                        "value":  "0x28",
-                                        "note":  ""
-                                    },
-                    "isp_mod":  {
-                                    "value":  "0x20",
-                                    "note":  ""
-                                },
-                    "dc_mod":  {
-                                   "value":  "0x10",
-                                   "note":  "closure of InventoryItemDescriptions.New: sellPriceModifier"
-                               },
-                    "dc_ammo":  {
-                                    "value":  "0x38",
-                                    "note":  "closure of InventoryItemDescriptions.New: ammo"
-                                },
-                    "lo_taken":  {
-                                     "value":  "0x10",
-                                     "note":  ""
-                                 },
-                    "slo_desc":  {
-                                     "value":  "0x18",
-                                     "note":  ""
-                                 },
-                    "rlo_item":  {
-                                     "value":  "0x18",
-                                     "note":  ""
-                                 },
-                    "rlo_desc":  {
-                                     "value":  "0x20",
-                                     "note":  ""
-                                 },
-                    "slod_fn":  {
-                                    "value":  "0x28",
-                                    "note":  ""
-                                },
-                    "slod_pos":  {
-                                     "value":  "0x30",
-                                     "note":  ""
-                                 },
-                    "rlod_pos":  {
-                                     "value":  "0x24",
-                                     "note":  ""
-                                 },
-                    "loid_item_fn":  {
-                                         "value":  "0x20",
-                                         "note":  ""
-                                     },
-                    "loid_count":  {
-                                       "value":  "0x28",
-                                       "note":  ""
-                                   },
-                    "loid_dur":  {
-                                     "value":  "0x2C",
-                                     "note":  ""
-                                 },
-                    "loot_tr":  {
-                                    "value":  "0x20",
-                                    "note":  ""
-                                },
-                    "loot_role":  {
-                                      "value":  "0x38",
-                                      "note":  ""
-                                  },
-                    "tr_x":  {
-                                 "value":  "0x10",
-                                 "note":  ""
-                             },
-                    "tr_y":  {
-                                 "value":  "0x18",
-                                 "note":  ""
-                             },
-                    "tr_z":  {
-                                 "value":  "0x20",
-                                 "note":  ""
-                             },
-                    "li_name":  {
-                                    "value":  "0x18",
-                                    "note":  ""
-                                },
-                    "li_inv":  {
-                                   "value":  "0x30",
-                                   "note":  ""
-                               },
-                    "vl_tr":  {
-                                  "value":  "0x20",
-                                  "note":  ""
-                              },
-                    "vli_inv":  {
-                                    "value":  "0x18",
-                                    "note":  ""
-                                },
-                    "vli_nick":  {
-                                     "value":  "0x30",
-                                     "note":  ""
-                                 },
-                    "vt_inv":  {
-                                   "value":  "0x20",
-                                   "note":  ""
-                               },
-                    "vt_nick":  {
-                                    "value":  "0x40",
-                                    "note":  ""
-                                },
-                    "lcd_cd_fn":  {
-                                      "value":  "0x28",
-                                      "note":  ""
-                                  },
-                    "lcd_pos":  {
-                                    "value":  "0x30",
-                                    "note":  ""
-                                },
-                    "sb_desc":  {
-                                    "value":  "0x20",
-                                    "note":  ""
-                                },
-                    "sb_empty":  {
-                                     "value":  "0x38",
-                                     "note":  ""
-                                 },
-                    "sbi_inv":  {
-                                    "value":  "0x18",
-                                    "note":  ""
-                                },
-                    "lsd_pos":  {
-                                    "value":  "0x34",
-                                    "note":  ""
-                                },
-                    "lsd_desc":  {
-                                     "value":  "0x18",
-                                     "note":  ""
-                                 },
-                    "pc_pos":  {
-                                   "value":  "0x38",
-                                   "note":  ""
-                               },
-                    "pc_empty":  {
-                                     "value":  "0x40",
-                                     "note":  ""
-                                 },
-                    "pci_inv":  {
-                                    "value":  "0x18",
-                                    "note":  ""
-                                },
-                    "sh_desc":  {
-                                    "value":  "0x18",
-                                    "note":  ""
-                                },
-                    "sh_cargo":  {
-                                     "value":  "0x20",
-                                     "note":  ""
-                                 },
-                    "lshd_pos":  {
-                                     "value":  "0x20",
-                                     "note":  ""
-                                 },
-                    "lshd_desc":  {
-                                      "value":  "0x18",
-                                      "note":  ""
-                                  },
-                    "cim_slots":  {
-                                      "value":  "0x10",
-                                      "note":  ""
-                                  },
-                    "cis_cargo":  {
-                                      "value":  "0x10",
-                                      "note":  ""
-                                  },
-                    "cd_desc":  {
-                                    "value":  "0x20",
-                                    "note":  ""
-                                },
-                    "cdsc_rare":  {
-                                      "value":  "0x20",
-                                      "note":  ""
-                                  },
-                    "fl_pos":  {
-                                   "value":  "0x18",
-                                   "note":  ""
-                               },
-                    "fl_fid":  {
-                                   "value":  "0x50",
-                                   "note":  ""
-                               },
-                    "sp_x":  {
-                                 "value":  "0x10",
-                                 "note":  ""
-                             },
-                    "sp_y":  {
-                                 "value":  "0x18",
-                                 "note":  ""
-                             },
-                    "sp_z":  {
-                                 "value":  "0x20",
-                                 "note":  ""
-                             },
-                    "fli_name":  {
-                                     "value":  "0x18",
-                                     "note":  ""
-                                 },
-                    "fli_pages":  {
-                                      "value":  "0x28",
-                                      "note":  ""
-                                  },
-                    "ipm_inv":  {
-                                    "value":  "0x20",
-                                    "note":  ""
-                                },
-                    "bl_desc":  {
-                                    "value":  "0x10",
-                                    "note":  ""
-                                },
-                    "blod_ids":  {
-                                     "value":  "0x10",
-                                     "note":  ""
-                                 },
-                    "blod_pos":  {
-                                     "value":  "0x18",
-                                     "note":  ""
-                                 },
-                    "blei_inv":  {
-                                     "value":  "0x14",
-                                     "note":  ""
-                                 },
-                    "bli_pages":  {
-                                      "value":  "0x20",
-                                      "note":  ""
-                                  },
-                    "bli_nick":  {
-                                     "value":  "0x38",
-                                     "note":  ""
-                                 },
-                    "bli_desc":  {
-                                     "value":  "0x18",
-                                     "note":  ""
-                                 },
-                    "view_custom":  {
-                                        "value":  "0xB8",
-                                        "note":  "BattleCharacterEntityView.CustomizationView"
-                                    },
-                    "cust_lods":  {
-                                      "value":  "0x20",
-                                      "note":  "CharacterCustomizationView._lods"
-                                  },
-                    "lod_beard":  {
-                                      "value":  "0x20",
-                                      "note":  "LodCharacterView._beardSkinned"
-                                  },
-                    "lod_brows":  {
-                                      "value":  "0x28",
-                                      "note":  ""
-                                  },
-                    "lod_lashes":  {
-                                       "value":  "0x30",
-                                       "note":  ""
-                                   },
-                    "lod_body":  {
-                                     "value":  "0x38",
-                                     "note":  ""
-                                 },
-                    "lod_hair":  {
-                                     "value":  "0x40",
-                                     "note":  ""
-                                 },
-                    "lod_bald":  {
-                                     "value":  "0x50",
-                                     "note":  ""
-                                 },
-                    "lod_bristle":  {
-                                        "value":  "0x68",
-                                        "note":  ""
-                                    },
-                    "lod_head":  {
-                                     "value":  "0x80",
-                                     "note":  ""
-                                 },
-                    "lod_strap":  {
-                                      "value":  "0x88",
-                                      "note":  ""
-                                  },
-                    "lod_bag":  {
-                                    "value":  "0x90",
-                                    "note":  ""
-                                },
-                    "lod_mask":  {
-                                     "value":  "0xA0",
-                                     "note":  ""
-                                 },
-                    "cust_body_mats":  {
-                                           "value":  "0x88",
-                                           "note":  ""
-                                       },
-                    "cust_head_mat":  {
-                                          "value":  "0xA8",
-                                          "note":  ""
-                                      },
-                    "cust_hair_mats":  {
-                                           "value":  "0x90",
-                                           "note":  ""
-                                       },
-                    "cust_bald_mat":  {
-                                          "value":  "0x98",
-                                          "note":  ""
-                                      },
-                    "cust_bristle_mat":  {
-                                             "value":  "0xA0",
-                                             "note":  ""
-                                         },
-                    "cust_brows_mat":  {
-                                           "value":  "0x78",
-                                           "note":  ""
-                                       },
-                    "rend_get_mats":  {
-                                          "value":  "0x626DD10",
-                                          "note":  "Renderer.get_materials"
-                                      },
-                    "rend_set_mats":  {
-                                          "value":  "0x6270340",
-                                          "note":  "Renderer.set_materials"
-                                      },
-                    "rend_set_shared":  {
-                                            "value":  "0x626EB10",
-                                            "note":  "Renderer.set_sharedMaterial"
-                                        },
-                    "mat_set_color":  {
-                                          "value":  "0x628F990",
-                                          "note":  "Material.set_color"
-                                      },
-                    "mat_set_shader":  {
-                                           "value":  "0x62902D0",
-                                           "note":  "Material.set_shader"
-                                       },
-                    "shader_find":  {
-                                        "value":  "0x6272FA0",
-                                        "note":  "Shader.Find"
-                                    },
-                    "mat_get_shader":  {
-                                           "value":  "0x628F8D0",
-                                           "note":  "Material.get_shader"
-                                       },
-                    "mat_set_int":  {
-                                        "value":  "0x628C890",
-                                        "note":  "Material.SetInt"
-                                    },
-                    "mat_set_color_name":  {
-                                               "value":  "0x628B9C0",
-                                               "note":  "Material.SetColor"
-                                           },
-                    "rend_bounds":  {
-                                        "value":  "0x626F0C0",
-                                        "note":  "Renderer.get_bounds"
-                                    },
-                    "rend_enabled":  {
-                                         "value":  "0x626F1A0",
-                                         "note":  "Renderer.get_enabled"
-                                     },
-                    "skin_bake":  {
-                                      "value":  "0x62A5FE0",
-                                      "note":  "SkinnedMeshRenderer.BakeMesh"
-                                  },
-                    "skin_root":  {
-                                      "value":  "0x62A6C40",
-                                      "note":  "SkinnedMeshRenderer.get_rootBone"
-                                  },
-                    "mesh_ctor":  {
-                                      "value":  "0x62A3E40",
-                                      "note":  "Mesh.ctor"
-                                  },
-                    "mesh_readable":  {
-                                          "value":  "0x62A4640",
-                                          "note":  "Mesh.get_isReadable"
-                                      },
-                    "mesh_vcount":  {
-                                        "value":  "0x62A4CA0",
-                                        "note":  "Mesh.get_vertexCount"
-                                    },
-                    "mesh_vstride":  {
-                                         "value":  "0x629ABD0",
-                                         "note":  "Mesh.GetVertexBufferStride"
-                                     },
-                    "mesh_vptr":  {
-                                      "value":  "0x62984F0",
-                                      "note":  "Mesh.GetNativeVertexBufferPtr"
-                                  },
-                    "mesh_iptr":  {
-                                      "value":  "0x6298430",
-                                      "note":  "Mesh.GetNativeIndexBufferPtr"
-                                  },
-                    "mesh_iformat":  {
-                                         "value":  "0x62A4500",
-                                         "note":  "Mesh.get_indexFormat"
-                                     },
-                    "mesh_icount":  {
-                                        "value":  "0x62967B0",
-                                        "note":  "Mesh.GetIndexCount"
-                                    },
-                    "comp_transform":  {
-                                           "value":  "0x62D9EF0",
-                                           "note":  "Component.get_transform"
-                                       },
-                    "trs_matrix":  {
-                                       "value":  "0x632C760",
-                                       "note":  "Transform.get_localToWorldMatrix"
-                                   },
-                    "head_pos":  {
-                                     "value":  "0xE8",
-                                     "note":  ""
-                                 },
-                    "movement_view":  {
-                                          "value":  "0x20",
-                                          "note":  ""
-                                      },
-                    "move_transform":  {
-                                           "value":  "0x20",
-                                           "note":  ""
-                                       },
-                    "tr_hier":  {
-                                    "value":  "0x28",
-                                    "note":  "TransformAccess hierarchy"
-                                },
-                    "bone_idx":  {
-                                     "value":  "0x30",
-                                     "note":  "TransformAccess index"
-                                 },
-                    "hier_list":  {
-                                      "value":  "0x18",
-                                      "note":  "transform pointer array"
-                                  },
-                    "hier_par":  {
-                                     "value":  "0x20",
-                                     "note":  "parent index array"
-                                 },
-                    "trs_size":  {
-                                     "value":  "0x30",
-                                     "note":  ""
-                                 },
-                    "hier_ptrs":  {
-                                      "value":  "0x30",
-                                      "note":  "transform pointer per index"
-                                  },
-                    "hier_cnt":  {
-                                     "value":  "0x28",
-                                     "note":  "pointer to the uint32 node count"
-                                 },
-                    "arr_len":  {
-                                    "value":  "0x18",
-                                    "note":  "Il2CppArray.length"
-                                },
-                    "dict_buckets":  {
-                                         "value":  "0x10",
-                                         "note":  "Dictionary.buckets"
-                                     },
-                    "cham_ti":  {
-                                    "value":  "0x81E4AF0",
-                                    "note":  "RenderingUtils"
-                                },
-                    "cham_mat":  {
-                                     "value":  "0x88",
-                                     "note":  "RenderingUtils.s_ErrorMaterial"
-                                 },
-                    "cham_ctor":  {
-                                      "value":  "0x628EC00",
-                                      "note":  "Material.ctor(Shader)"
-                                  },
-                    "cham_shared":  {
-                                        "value":  "0x626EB10",
-                                        "note":  "Renderer.set_sharedMaterial"
-                                    },
-                    "cham_beard":  {
-                                       "value":  "0x10",
-                                       "note":  "LodCharacterView._beard"
-                                   },
-                    "cham_bald_r":  {
-                                        "value":  "0x58",
-                                        "note":  "LodCharacterView.BaldRenderer"
-                                    },
-                    "cham_bristle_r":  {
-                                           "value":  "0x70",
-                                           "note":  "LodCharacterView.BristleRenderer"
-                                       },
-                    "cham_upd":  {
-                                     "value":  "0x9363D0",
-                                     "note":  "BattleEntitiesUpdater.Update"
-                                 },
-                    "cham_custom":  {
-                                        "value":  "0x36424F0",
-                                        "note":  "CharacterCustomizationView.Customize"
-                                    },
-                    "cham_model":  {
-                                       "value":  "0xD8",
-                                       "note":  ""
-                                   },
-                    "cham_color":  {
-                                       "value":  "0xD0",
-                                       "note":  ""
-                                   },
-                    "cham_queue":  {
-                                       "value":  "0x62901D0",
-                                       "note":  "Material.set_renderQueue"
-                                   },
-                    "cham_mat_ti":  {
-                                        "value":  "0x81DBB40",
-                                        "note":  ""
-                                    },
-                    "cham_skin_ti":  {
-                                         "value":  "0x82521A0",
-                                         "note":  ""
-                                     },
-                    "cham_mesh_ti":  {
-                                         "value":  "0x81E43F8",
-                                         "note":  ""
-                                     },
-                    "cham_sex_ti":  {
-                                        "value":  "0x8240CD0",
-                                        "note":  ""
-                                    },
-                    "cham_res_ti":  {
-                                        "value":  "0x81F23B0",
-                                        "note":  ""
-                                    }
-                }
+  "Game": "Rob Run",
+  "Build": "26549963",
+  "Dumped At": "2026-12-07 08:08",
+  "Dumped With": "VeoxDMA canonical memory reference",
+  "Total Offsets": 677,
+  "Offsets": {
+    "rr.kPeTimestamp": {
+      "value": "0x6B00114Du",
+      "note": ""
+    },
+    "rr.kPeSizeOfImage": {
+      "value": "0x0904F000u",
+      "note": ""
+    },
+    "rr.kUnityPlayerPeTimestamp": {
+      "value": "0x6A28669Fu",
+      "note": ""
+    },
+    "rr.kUnityPlayerPeSizeOfImage": {
+      "value": "0x02426000u",
+      "note": ""
+    },
+    "ClassTable.Slot": {
+      "value": "0x8625440",
+      "note": ""
+    },
+    "ClassTable.MetadataHeaderSlot": {
+      "value": "0x8625550",
+      "note": ""
+    },
+    "ClassIndex.BattleCharacterModel": {
+      "value": "4309",
+      "note": ""
+    },
+    "ClassIndex.CharacterTransformModel": {
+      "value": "3426",
+      "note": ""
+    },
+    "ClassIndex.BattleEntitiesModel": {
+      "value": "5510",
+      "note": ""
+    },
+    "ClassIndex.BattleEntitiesUpdater": {
+      "value": "5517",
+      "note": ""
+    },
+    "ClassIndex.BattleModel": {
+      "value": "5520",
+      "note": ""
+    },
+    "ClassIndex.BattleCameraModel": {
+      "value": "7868",
+      "note": ""
+    },
+    "ClassIndex.PlayerEntityModel": {
+      "value": "8692",
+      "note": ""
+    },
+    "ClassIndex.BattleCharacterEntityModel": {
+      "value": "9036",
+      "note": ""
+    },
+    "ClassIndex.GameGame": {
+      "value": "29335",
+      "note": ""
+    },
+    "ClassIndex.GameGameModel": {
+      "value": "29336",
+      "note": ""
+    },
+    "ClassIndex.CinemachineBrain": {
+      "value": "29521",
+      "note": ""
+    },
+    "ClassIndex.CinemachineCore": {
+      "value": "29618",
+      "note": ""
+    },
+    "Object.klass": {
+      "value": "0x00",
+      "note": "Il2CppClass*"
+    },
+    "Object.monitor": {
+      "value": "0x08",
+      "note": ""
+    },
+    "Object.m_CachedPtr": {
+      "value": "0x10",
+      "note": "UnityEngine.Object -> native"
+    },
+    "Klass.name_ptr": {
+      "value": "0x10",
+      "note": "char*"
+    },
+    "Klass.namespace_ptr": {
+      "value": "0x18",
+      "note": "char*"
+    },
+    "Klass.parent": {
+      "value": "0x58",
+      "note": "Il2CppClass*"
+    },
+    "Klass.fields": {
+      "value": "0x80",
+      "note": "FieldInfo*"
+    },
+    "Klass.static_fields": {
+      "value": "0xB8",
+      "note": ""
+    },
+    "Klass.instance_size": {
+      "value": "0xF8",
+      "note": "uint32"
+    },
+    "Klass.flags": {
+      "value": "0x118",
+      "note": "uint32"
+    },
+    "Klass.field_count": {
+      "value": "0x124",
+      "note": "uint16"
+    },
+    "FieldInfo.stride": {
+      "value": "0x20",
+      "note": ""
+    },
+    "FieldInfo.name": {
+      "value": "0x00",
+      "note": "char*"
+    },
+    "FieldInfo.type": {
+      "value": "0x08",
+      "note": "Il2CppType*"
+    },
+    "FieldInfo.parent": {
+      "value": "0x10",
+      "note": "Il2CppClass*"
+    },
+    "FieldInfo.offset": {
+      "value": "0x18",
+      "note": "int32"
+    },
+    "Il2CppType.code": {
+      "value": "0x0A",
+      "note": "type-code byte"
+    },
+    "Il2CppType.CodeBoolean": {
+      "value": "0x02",
+      "note": ""
+    },
+    "Il2CppType.CodeClass": {
+      "value": "0x12",
+      "note": ""
+    },
+    "Il2CppType.CodeGenericInstance": {
+      "value": "0x15",
+      "note": ""
+    },
+    "Il2CppType.CodeObject": {
+      "value": "0x1C",
+      "note": ""
+    },
+    "Il2CppString.length": {
+      "value": "0x10",
+      "note": "int32 UTF-16 code units"
+    },
+    "Il2CppString.chars": {
+      "value": "0x14",
+      "note": "UTF-16 data, not a char*"
+    },
+    "Array.max_length": {
+      "value": "0x18",
+      "note": "uint64 length"
+    },
+    "Array.vector": {
+      "value": "0x20",
+      "note": "element data"
+    },
+    "Array.stride": {
+      "value": "0x08",
+      "note": "reference array stride"
+    },
+    "List.items": {
+      "value": "0x10",
+      "note": "backing array pointer"
+    },
+    "List.count": {
+      "value": "0x18",
+      "note": "int32 count"
+    },
+    "Dict.entries": {
+      "value": "0x18",
+      "note": "entries array pointer"
+    },
+    "Dict.count": {
+      "value": "0x20",
+      "note": "int32 count incl. removed"
+    },
+    "Dict.freeList": {
+      "value": "0x24",
+      "note": ""
+    },
+    "Dict.freeCount": {
+      "value": "0x28",
+      "note": ""
+    },
+    "Dict.version": {
+      "value": "0x2C",
+      "note": "Dictionary<int, reference>: hash, next, key, pad, value."
+    },
+    "Dict.entry_stride": {
+      "value": "0x18",
+      "note": ""
+    },
+    "Dict.entry_hash": {
+      "value": "0x00",
+      "note": ""
+    },
+    "Dict.entry_next": {
+      "value": "0x04",
+      "note": ""
+    },
+    "Dict.entry_key": {
+      "value": "0x08",
+      "note": ""
+    },
+    "Dict.entry_value": {
+      "value": "0x10",
+      "note": "Dictionary<reference, reference>: hash, next, key(8), value(8)."
+    },
+    "Dict.ref_entry_key": {
+      "value": "0x08",
+      "note": ""
+    },
+    "Dict.ref_entry_value": {
+      "value": "0x10",
+      "note": "Allocated entry predicate used by this runtime: next >= -1."
+    },
+    "Game.ActiveUpdaters": {
+      "value": "0x20",
+      "note": "List<reference>"
+    },
+    "Game.GameModel": {
+      "value": "0xD8",
+      "note": ""
+    },
+    "GameModel.BattleModel": {
+      "value": "0x10",
+      "note": ""
+    },
+    "BattleModel.BattleCharacterModel": {
+      "value": "0x20",
+      "note": ""
+    },
+    "BattleModel.PlayerRotationInput": {
+      "value": "0x40",
+      "note": ""
+    },
+    "BattleModel.EntityModelDict": {
+      "value": "0x50",
+      "note": ""
+    },
+    "BattleModel.BattleEntitiesModel": {
+      "value": "0x90",
+      "note": ""
+    },
+    "BattleModel.PlayerEntityModel": {
+      "value": "0xD0",
+      "note": ""
+    },
+    "BattleModel.BattleCameraModel": {
+      "value": "0x358",
+      "note": ""
+    },
+    "BattleModel.WorldEntitiesModel": {
+      "value": "0x518",
+      "note": ""
+    },
+    "BattleModel.WorldEntitiesModelAlt": {
+      "value": "0x60",
+      "note": ""
+    },
+    "BattleModel.CharacterSlotsModel": {
+      "value": "0x248",
+      "note": ""
+    },
+    "BattleModel.CharacterSlotsModelLegacy": {
+      "value": "0x4D0",
+      "note": ""
+    },
+    "BattleModel.ProlongedInteractionDialog": {
+      "value": "0x188",
+      "note": ""
+    },
+    "BattleModel.CoinsModel": {
+      "value": "0x4A8",
+      "note": ""
+    },
+    "BattleModel.CryptoCoinsModel": {
+      "value": "0x4B0",
+      "note": ""
+    },
+    "BattleModel.DelayedUseAction": {
+      "value": "0x610",
+      "note": ""
+    },
+    "BattleModel.BattleSettings": {
+      "value": "0x98",
+      "note": ""
+    },
+    "BattleSettingsDescription.Id": {
+      "value": "0x10",
+      "note": ""
+    },
+    "PlayerRotationInputModel.Yaw": {
+      "value": "0x10",
+      "note": ""
+    },
+    "PlayerRotationInputModel.Pitch": {
+      "value": "0x14",
+      "note": ""
+    },
+    "PlayerRotationInputModel.RotationQuat": {
+      "value": "0x1C",
+      "note": ""
+    },
+    "BattleEntitiesModel.EntityDict": {
+      "value": "0x50",
+      "note": "Dictionary<int, entity>"
+    },
+    "BattleEntitiesModel.WorldEntitiesModel": {
+      "value": "0x60",
+      "note": "new offset set"
+    },
+    "BattleEntitiesModel.CharacterSlotsRoot": {
+      "value": "0x80",
+      "note": "legacy fallback"
+    },
+    "BattleEntitiesModel.LocalPlayerEntityModel": {
+      "value": "0xD0",
+      "note": ""
+    },
+    "BattleEntitiesModel.Player": {
+      "value": "0xD0",
+      "note": "new offset set alias"
+    },
+    "CharacterSlotsRoot.SlotDict": {
+      "value": "0x18",
+      "note": "Dictionary<int, slot>"
+    },
+    "CharacterSlotsModel.SlotDict": {
+      "value": "0x18",
+      "note": "new offset set"
+    },
+    "CharacterSlotsModel.SlotDictLegacy": {
+      "value": "0x10",
+      "note": ""
+    },
+    "BattleCharacterSlotModel._data": {
+      "value": "0x10",
+      "note": ""
+    },
+    "BattleCharacterSlotModel.Description": {
+      "value": "0x18",
+      "note": ""
+    },
+    "BattleCharacterSlotData.EntityId": {
+      "value": "0x20",
+      "note": ""
+    },
+    "BattleCharacterSlotData.PublicId": {
+      "value": "0x28",
+      "note": ""
+    },
+    "BattleCharacterSlotData.Nickname": {
+      "value": "0x30",
+      "note": "wrapper; string at +0x18"
+    },
+    "BattleCharacterSlotData.ClanTag": {
+      "value": "0x38",
+      "note": "wrapper; string at +0x18"
+    },
+    "BattleCharacterSlotData.wrapper_value": {
+      "value": "0x18",
+      "note": ""
+    },
+    "PlayerEntityModel.EntityId": {
+      "value": "0x10",
+      "note": "int32 local id"
+    },
+    "PlayerEntityModel.Client": {
+      "value": "0x18",
+      "note": "new offset set"
+    },
+    "PlayerEntityModel.Server": {
+      "value": "0x20",
+      "note": "new offset set"
+    },
+    "PlayerEntityModel.BattleCharacterModel": {
+      "value": "0x20",
+      "note": "server-side character"
+    },
+    "PlayerEntityModel.PublicId": {
+      "value": "0x28",
+      "note": "int64"
+    },
+    "BattleCharacterEntityModel.Slots": {
+      "value": "0x18",
+      "note": "array"
+    },
+    "BattleCharacterEntityModel.ClientModel": {
+      "value": "0x20",
+      "note": "new offset set"
+    },
+    "BattleCharacterEntityModel.ServerModel": {
+      "value": "0x28",
+      "note": "new offset set"
+    },
+    "BattleCharacterEntityModel.SimulatedModel": {
+      "value": "0x30",
+      "note": "legacy path"
+    },
+    "BattleCharacterEntityModel.BattleCharacterModel": {
+      "value": "0x20",
+      "note": "alias for ClientModel"
+    },
+    "BattleCharacterModel.PrivateModel": {
+      "value": "0x10",
+      "note": ""
+    },
+    "BattleCharacterModel.Id": {
+      "value": "0x38",
+      "note": ""
+    },
+    "BattleCharacterModel.Data": {
+      "value": "0x40",
+      "note": ""
+    },
+    "BattleCharacterModel.Config": {
+      "value": "0x48",
+      "note": ""
+    },
+    "BattleCharacterModel.BodyIdModel": {
+      "value": "0x50",
+      "note": ""
+    },
+    "BattleCharacterModel.CharacterTransformModel": {
+      "value": "0x58",
+      "note": ""
+    },
+    "BattleCharacterModel.ReplicatedTransform": {
+      "value": "0x60",
+      "note": ""
+    },
+    "BattleCharacterModel.LastPosition": {
+      "value": "0x68",
+      "note": ""
+    },
+    "BattleCharacterModel.LookDirection": {
+      "value": "0x70",
+      "note": ""
+    },
+    "BattleCharacterModel.ReplicatedLookDirection": {
+      "value": "0x78",
+      "note": ""
+    },
+    "BattleCharacterModel.LookDirectionInput": {
+      "value": "0xB0",
+      "note": ""
+    },
+    "BattleCharacterModel.Velocity": {
+      "value": "0xB8",
+      "note": ""
+    },
+    "BattleCharacterModel.IsDeadWrapper": {
+      "value": "0xF0",
+      "note": ""
+    },
+    "BattleCharacterModel.HitBoxAccess": {
+      "value": "0x120",
+      "note": ""
+    },
+    "BattleCharacterModel.HitBoxId": {
+      "value": "0x128",
+      "note": ""
+    },
+    "BattleCharacterModel.SkeletonAnimation": {
+      "value": "0x130",
+      "note": ""
+    },
+    "BattleCharacterModel.Skeleton": {
+      "value": "0x138",
+      "note": ""
+    },
+    "BattleCharacterModel.Animator": {
+      "value": "0x140",
+      "note": ""
+    },
+    "BattleCharacterModel.IsSprinting": {
+      "value": "0x148",
+      "note": ""
+    },
+    "BattleCharacterModel.Weapon": {
+      "value": "0x150",
+      "note": ""
+    },
+    "BattleCharacterModel.WeaponReload": {
+      "value": "0x158",
+      "note": ""
+    },
+    "BattleCharacterModel.IsBackgroundReload": {
+      "value": "0x200",
+      "note": ""
+    },
+    "BattleCharacterModel.RobberInventoryCost": {
+      "value": "0x268",
+      "note": ""
+    },
+    "BattleCharacterModel.Knockout": {
+      "value": "0x298",
+      "note": ""
+    },
+    "BattleCharacterModel.ProlongedInteraction": {
+      "value": "0x340",
+      "note": ""
+    },
+    "BattleCharacterModel.Crouch": {
+      "value": "0x160",
+      "note": ""
+    },
+    "BattleCharacterModel.ItemInHands": {
+      "value": "0x170",
+      "note": ""
+    },
+    "BattleCharacterModel.CharacterSpeed": {
+      "value": "0x180",
+      "note": ""
+    },
+    "BattleCharacterModel.HasArmor": {
+      "value": "0x1B8",
+      "note": ""
+    },
+    "BattleCharacterModel.InVehicle": {
+      "value": "0x1C8",
+      "note": ""
+    },
+    "BattleCharacterModel.State": {
+      "value": "0x1E0",
+      "note": ""
+    },
+    "BattleCharacterModel.PlayerRole": {
+      "value": "0x208",
+      "note": ""
+    },
+    "BattleCharacterModel.ChangeRoleTickIndex": {
+      "value": "0x218",
+      "note": ""
+    },
+    "BattleCharacterModel.Pbm": {
+      "value": "0x258",
+      "note": ""
+    },
+    "BattleCharacterModel.BecomeRobberModel": {
+      "value": "0x260",
+      "note": ""
+    },
+    "BattleCharacterModel.CenterPosition": {
+      "value": "0x290",
+      "note": ""
+    },
+    "BattleCharacterModel.Revival": {
+      "value": "0x2A0",
+      "note": ""
+    },
+    "BattleCharacterModel.Knockdown": {
+      "value": "0x2D0",
+      "note": ""
+    },
+    "BattleCharacterModel.KnockdownLeaveState": {
+      "value": "0x2D8",
+      "note": ""
+    },
+    "BattleCharacterModel.CapsuleColliderParams": {
+      "value": "0x318",
+      "note": ""
+    },
+    "CharacterTransformModel.Position": {
+      "value": "0x10",
+      "note": "V3 + pitch/yaw/roll (radians)"
+    },
+    "CharacterTransformModel.X": {
+      "value": "0x10",
+      "note": "new offset set"
+    },
+    "CharacterTransformModel.Y": {
+      "value": "0x14",
+      "note": "new offset set"
+    },
+    "CharacterTransformModel.Z": {
+      "value": "0x18",
+      "note": "new offset set"
+    },
+    "CharacterTransformModel.Yaw": {
+      "value": "0x20",
+      "note": "new offset set"
+    },
+    "BattleCharacterPrivateModel.HealthModelAlt": {
+      "value": "0x38",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.Inventory": {
+      "value": "0x150",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.HealthModel": {
+      "value": "0x1B0",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.Aiming": {
+      "value": "0x1F0",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.EquipSlots": {
+      "value": "0x158",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.InitArmorModel": {
+      "value": "0x168",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.Pockets": {
+      "value": "0x170",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.SprintModel": {
+      "value": "0x1D8",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.CheatSprintEnabled": {
+      "value": "0x238",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.CheatReduceIncomeDamage": {
+      "value": "0x240",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.CheatReduceIncomeDetention": {
+      "value": "0x250",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.InventoryUseItem": {
+      "value": "0x260",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.InteractModel": {
+      "value": "0x288",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.MoveSpeedModel": {
+      "value": "0x2C8",
+      "note": ""
+    },
+    "BattleCharacterPrivateModel.Stamina": {
+      "value": "0x2E8",
+      "note": ""
+    },
+    "HealthModel.Health": {
+      "value": "0x10",
+      "note": "primitive wrapper"
+    },
+    "HealthModel.IsDead": {
+      "value": "0x18",
+      "note": "primitive wrapper"
+    },
+    "HealthModel.MaxAmount": {
+      "value": "0x20",
+      "note": "int32"
+    },
+    "HealthModel.CriticalHealth": {
+      "value": "0x24",
+      "note": "int32"
+    },
+    "BattleData.Common": {
+      "value": "0x20",
+      "note": "BattleCharacterModel+0x40 -> +0x20"
+    },
+    "CommonModel.Role": {
+      "value": "0x20",
+      "note": ""
+    },
+    "CommonModel.Position": {
+      "value": "0x28",
+      "note": ""
+    },
+    "CommonModel.LookDirection": {
+      "value": "0x30",
+      "note": ""
+    },
+    "CommonModel.IsFiring": {
+      "value": "0x68",
+      "note": ""
+    },
+    "CommonModel.IsSprinting": {
+      "value": "0x88",
+      "note": ""
+    },
+    "CommonModel.ReloadState": {
+      "value": "0x90",
+      "note": ""
+    },
+    "CommonModel.IsBackgroundReload": {
+      "value": "0xA0",
+      "note": ""
+    },
+    "CommonModel.IsCrouching": {
+      "value": "0xA8",
+      "note": ""
+    },
+    "CommonModel.IsDead": {
+      "value": "0xE0",
+      "note": ""
+    },
+    "CommonModel.VehicleEntityId": {
+      "value": "0xF0",
+      "note": ""
+    },
+    "ReferenceData.Value": {
+      "value": "0x18",
+      "note": ""
+    },
+    "BecomeRobberModel._ts": {
+      "value": "0x10",
+      "note": "IPrimitiveData<long>"
+    },
+    "BecomeRobberModel._mutuallyExclusiveProcess": {
+      "value": "0x18",
+      "note": ""
+    },
+    "ChangeRoleTickIndexModel.Value": {
+      "value": "0x10",
+      "note": "long"
+    },
+    "Description.Name": {
+      "value": "0x10",
+      "note": ""
+    },
+    "WeaponModel.ItemInHands": {
+      "value": "0x10",
+      "note": ""
+    },
+    "KnockoutModel.Phase": {
+      "value": "0x18",
+      "note": ""
+    },
+    "KnockoutModel.PhaseDescription": {
+      "value": "0x18",
+      "note": ""
+    },
+    "KnockoutModel.DescriptionId": {
+      "value": "0x10",
+      "note": ""
+    },
+    "KnockoutModel.EndTs": {
+      "value": "0x10",
+      "note": "TimestampData (+0x18 i64)"
+    },
+    "KnockoutModel.IsSurrendered": {
+      "value": "0x70",
+      "note": ""
+    },
+    "KnockoutModel.IsHandcuffing": {
+      "value": "0x71",
+      "note": ""
+    },
+    "KnockoutModel.IsHandcuffed": {
+      "value": "0x72",
+      "note": ""
+    },
+    "PlayerClient.BattleCameraModel": {
+      "value": "0x258",
+      "note": ""
+    },
+    "PlayerClient.AimAssist": {
+      "value": "0x2A0",
+      "note": ""
+    },
+    "PlayerClient.AutoFire": {
+      "value": "0x2A8",
+      "note": ""
+    },
+    "PlayerClient.Recoil": {
+      "value": "0x2B8",
+      "note": ""
+    },
+    "PlayerClient.FakeSpread": {
+      "value": "0x2C0",
+      "note": ""
+    },
+    "PlayerClient.InventoryProgressItem": {
+      "value": "0x1A8",
+      "note": ""
+    },
+    "PlayerClient.InventoryIntention": {
+      "value": "0x1B0",
+      "note": ""
+    },
+    "PlayerClient.AccelerationWeightSpeed": {
+      "value": "0x258",
+      "note": ""
+    },
+    "PlayerClient.AutoLootAfterBreak": {
+      "value": "0x2B0",
+      "note": ""
+    },
+    "AimAssist.IsActive": {
+      "value": "0x10",
+      "note": ""
+    },
+    "AimAssist.HasTarget": {
+      "value": "0x12",
+      "note": ""
+    },
+    "AimAssist.Correction": {
+      "value": "0x28",
+      "note": ""
+    },
+    "AimAssist.BlockTimer": {
+      "value": "0x34",
+      "note": ""
+    },
+    "CharacterClientModel.FireModel": {
+      "value": "0xB8",
+      "note": ""
+    },
+    "CharacterFireModel.IsFiring": {
+      "value": "0x10",
+      "note": ""
+    },
+    "CharacterFireModel.HasShot": {
+      "value": "0x11",
+      "note": ""
+    },
+    "CharacterFireModel.ShotIndex": {
+      "value": "0x14",
+      "note": ""
+    },
+    "CharacterFireModel.ShotTime": {
+      "value": "0x18",
+      "note": ""
+    },
+    "RecoilModel.OffsetVec": {
+      "value": "0x10",
+      "note": "Vector2 (8 bytes)"
+    },
+    "FakeSpreadModel.Spread": {
+      "value": "0x10",
+      "note": ""
+    },
+    "FakeSpreadModel.Air": {
+      "value": "0x14",
+      "note": ""
+    },
+    "FakeSpreadModel.Move": {
+      "value": "0x18",
+      "note": ""
+    },
+    "LookDirectionModel.Value": {
+      "value": "0x10",
+      "note": ""
+    },
+    "LookDirectionModel.Yaw": {
+      "value": "0x1C",
+      "note": ""
+    },
+    "LookDirectionModel.Pitch": {
+      "value": "0x20",
+      "note": ""
+    },
+    "LookDirectionInput.X": {
+      "value": "0x10",
+      "note": ""
+    },
+    "LookDirectionInput.Y": {
+      "value": "0x14",
+      "note": ""
+    },
+    "LookDirectionInput.Contains": {
+      "value": "0x18",
+      "note": ""
+    },
+    "ReplicatedTransformModel.PositionPrimitive": {
+      "value": "0x10",
+      "note": ""
+    },
+    "ReplicatedTransformModel.OrientationPrimitive": {
+      "value": "0x18",
+      "note": ""
+    },
+    "SkeletonConfig.BonesCount": {
+      "value": "0x10",
+      "note": ""
+    },
+    "SkeletonConfig.BoneDataSize": {
+      "value": "0x14",
+      "note": ""
+    },
+    "SkeletonConfig.LocalPosOriOff": {
+      "value": "0x18",
+      "note": ""
+    },
+    "SkeletonConfig.ModelOriOff": {
+      "value": "0x1C",
+      "note": ""
+    },
+    "SkeletonConfig.LengthOff": {
+      "value": "0x20",
+      "note": ""
+    },
+    "SkeletonConfig.HierarchyData": {
+      "value": "0x28",
+      "note": ""
+    },
+    "SkeletonConfig.RootIndex": {
+      "value": "0x34",
+      "note": ""
+    },
+    "SkeletonConfig.NeckIndex": {
+      "value": "0x44",
+      "note": ""
+    },
+    "SkeletonConfig.Head1Index": {
+      "value": "0x48",
+      "note": ""
+    },
+    "SkeletonModel.Description": {
+      "value": "0x10",
+      "note": ""
+    },
+    "SkeletonModel.BonesData": {
+      "value": "0x18",
+      "note": ""
+    },
+    "SkeletonModel.BattlePlayerCapacity": {
+      "value": "320",
+      "note": "------------------------------------------------------------------"
+    },
+    "BattleEntitiesUpdater._battleModel": {
+      "value": "0x70",
+      "note": ""
+    },
+    "BattleEntitiesUpdater._characterEntityViews": {
+      "value": "0x110",
+      "note": "Dictionary<int, view>"
+    },
+    "UpdaterChain.a_step": {
+      "value": "0x50",
+      "note": ""
+    },
+    "UpdaterChain.b_step": {
+      "value": "0x18",
+      "note": ""
+    },
+    "UpdaterChain.c_step": {
+      "value": "0x90",
+      "note": ""
+    },
+    "BattleCharacterEntityView.NativeObject": {
+      "value": "0x10",
+      "note": "native Unity object"
+    },
+    "BattleCharacterEntityView.MovementView": {
+      "value": "0x20",
+      "note": ""
+    },
+    "BattleCharacterEntityView.AnimationView": {
+      "value": "0x28",
+      "note": ""
+    },
+    "BattleCharacterEntityView.WithWeaponView": {
+      "value": "0x30",
+      "note": ""
+    },
+    "BattleCharacterEntityView.HeadPosition": {
+      "value": "0xE8",
+      "note": ""
+    },
+    "AnimationView.HeadView": {
+      "value": "0x28",
+      "note": ""
+    },
+    "AnimationView.TorsoView": {
+      "value": "0x30",
+      "note": ""
+    },
+    "HeadView.Neck": {
+      "value": "0x20",
+      "note": ""
+    },
+    "HeadView.Head": {
+      "value": "0x28",
+      "note": ""
+    },
+    "HeadView.Top": {
+      "value": "0x30",
+      "note": "optional, present in some views"
+    },
+    "TorsoView.Root": {
+      "value": "0x20",
+      "note": "at the feet, not the pelvis"
+    },
+    "TorsoView.LowerSpine": {
+      "value": "0x28",
+      "note": ""
+    },
+    "TorsoView.UpperSpine": {
+      "value": "0x30",
+      "note": ""
+    },
+    "WithWeaponView.LeftArm": {
+      "value": "0x58",
+      "note": ""
+    },
+    "WithWeaponView.RightArm": {
+      "value": "0x60",
+      "note": ""
+    },
+    "WithWeaponView.LeftLeg": {
+      "value": "0x68",
+      "note": ""
+    },
+    "WithWeaponView.RightLeg": {
+      "value": "0x70",
+      "note": ""
+    },
+    "LimbIK.Bones": {
+      "value": "0x40",
+      "note": "Transform[]; arms/legs are 3 elements"
+    },
+    "PoseIKView.Bones": {
+      "value": "0x30",
+      "note": ""
+    },
+    "PoseIKView.BoneSet": {
+      "value": "0x50",
+      "note": "Dictionary<string, Transform>"
+    },
+    "UnityTransform.native": {
+      "value": "0x10",
+      "note": "managed -> native"
+    },
+    "UnityTransform.hierarchy": {
+      "value": "0x28",
+      "note": "native -> hierarchy"
+    },
+    "UnityTransform.index": {
+      "value": "0x30",
+      "note": "uint32"
+    },
+    "UnityTransform.matrices": {
+      "value": "0x18",
+      "note": "hierarchy -> LocalTRS[]"
+    },
+    "UnityTransform.parents": {
+      "value": "0x20",
+      "note": "hierarchy -> int32[]"
+    },
+    "UnityTransform.pointers": {
+      "value": "0x30",
+      "note": "hierarchy -> Transform*[]"
+    },
+    "UnityTransform.count": {
+      "value": "0x38",
+      "note": "int32"
+    },
+    "UnityTransform.trs_stride": {
+      "value": "0x30",
+      "note": ""
+    },
+    "LocalTRS.translation": {
+      "value": "0x00",
+      "note": "float4, xyz used"
+    },
+    "LocalTRS.rotation": {
+      "value": "0x10",
+      "note": "quaternion xyzw"
+    },
+    "LocalTRS.scale": {
+      "value": "0x20",
+      "note": "float4, xyz used"
+    },
+    "UnityPlayerRva.get_position_icall": {
+      "value": "0x000CCA20",
+      "note": ""
+    },
+    "UnityPlayerRva.native_impl_a": {
+      "value": "0x006684F0",
+      "note": ""
+    },
+    "UnityPlayerRva.native_impl_b": {
+      "value": "0x00059AF0",
+      "note": ""
+    },
+    "BattleCameraModelOffsets.Position": {
+      "value": "0x10",
+      "note": "V3"
+    },
+    "BattleCameraModelOffsets.Orientation": {
+      "value": "0x1C",
+      "note": "quaternion xyzw"
+    },
+    "BattleCameraModelOffsets.LookQuat": {
+      "value": "0x2C",
+      "note": "quaternion xyzw"
+    },
+    "BattleCameraModelOffsets.Forward": {
+      "value": "0x3C",
+      "note": "V3"
+    },
+    "BattleCameraModelOffsets.Right": {
+      "value": "0x48",
+      "note": "V3"
+    },
+    "BattleCameraModelOffsets.Up": {
+      "value": "0x54",
+      "note": "V3"
+    },
+    "BattleCameraModelOffsets.Distance": {
+      "value": "0x60",
+      "note": "float"
+    },
+    "BattleCameraModelOffsets.BlockEnd": {
+      "value": "0x60",
+      "note": "new offset set: end of camera block"
+    },
+    "BattleCameraModelOffsets.DefaultFovDeg": {
+      "value": "60.0f",
+      "note": ""
+    },
+    "Cinemachine.CoreInstance": {
+      "value": "0x08",
+      "note": ""
+    },
+    "Cinemachine.BrainList": {
+      "value": "0x10",
+      "note": "List<CinemachineBrain>"
+    },
+    "Cinemachine.BrainFov": {
+      "value": "0xB0",
+      "note": "vertical FOV degrees"
+    },
+    "Cinemachine.BrainStateLensFov": {
+      "value": "0xB0",
+      "note": "new offset set alias"
+    },
+    "CharacterInventoryModel.CellsSize": {
+      "value": "0x10",
+      "note": "InventoryCellsSizeDescription*"
+    },
+    "CharacterInventoryModel.Backpack": {
+      "value": "0x20",
+      "note": "EquipSlotModel*"
+    },
+    "CharacterInventoryModel.BaseLines": {
+      "value": "0x28",
+      "note": "int32"
+    },
+    "InventoryCellsSizeDescription.Columns": {
+      "value": "0x20",
+      "note": "int32"
+    },
+    "InventoryCellsSizeDescription.MaximumLines": {
+      "value": "0x24",
+      "note": "int32"
+    },
+    "InventorySlotsModel.Models": {
+      "value": "0x18",
+      "note": "Dictionary<desc, slot>"
+    },
+    "InventorySlotDescription.Id": {
+      "value": "0x10",
+      "note": "managed string"
+    },
+    "InventorySlotDescription.Index": {
+      "value": "0x18",
+      "note": "int32"
+    },
+    "InventorySlotModel.Item": {
+      "value": "0x18",
+      "note": "ItemModel*"
+    },
+    "InventorySlotModel.Stack": {
+      "value": "0x20",
+      "note": "StackModel*"
+    },
+    "InventoryItemModel.Data": {
+      "value": "0x10",
+      "note": "InventorySlotData*"
+    },
+    "InventoryStackModel.Data": {
+      "value": "0x10",
+      "note": "InventorySlotData*"
+    },
+    "InventorySlotData.Value": {
+      "value": "0x18",
+      "note": "inherited packed uint32"
+    },
+    "PrimitiveData.ModelData": {
+      "value": "0x10",
+      "note": "new offset set: primitive model -> data"
+    },
+    "PrimitiveData.value": {
+      "value": "0x18",
+      "note": "verified inflated wrapper"
+    },
+    "PackedSlot.DurabilityBits": {
+      "value": "4",
+      "note": ""
+    },
+    "PackedSlot.PayloadBits": {
+      "value": "15",
+      "note": ""
+    },
+    "PackedSlot.ItemBits": {
+      "value": "13",
+      "note": ""
+    },
+    "PackedSlot.DurabilityMask": {
+      "value": "0xF",
+      "note": ""
+    },
+    "PackedSlot.PayloadMask": {
+      "value": "0x7FFF",
+      "note": ""
+    },
+    "PackedSlot.ItemMask": {
+      "value": "0x1FFF",
+      "note": ""
+    },
+    "PackedSlot.DurabilityShift": {
+      "value": "0",
+      "note": ""
+    },
+    "PackedSlot.PayloadShift": {
+      "value": "4",
+      "note": ""
+    },
+    "PackedSlot.ItemShift": {
+      "value": "19",
+      "note": ""
+    },
+    "InventoryRva.SlotItemGetter": {
+      "value": "0x048D1CB0",
+      "note": ""
+    },
+    "InventoryRva.StackValueGetter": {
+      "value": "0x048D1130",
+      "note": ""
+    },
+    "InventoryItemDescription.Id": {
+      "value": "0x10",
+      "note": "inherited string Id"
+    },
+    "InventoryItemDescription.Index": {
+      "value": "0x18",
+      "note": "int32"
+    },
+    "InventoryItemDescription.EnumItemIndex": {
+      "value": "0x18",
+      "note": "new offset set alias"
+    },
+    "InventoryItemDescription.CellWidth": {
+      "value": "0x24",
+      "note": "int32"
+    },
+    "InventoryItemDescription.CellHeight": {
+      "value": "0x28",
+      "note": "int32"
+    },
+    "InventoryItemDescription.StackSize": {
+      "value": "0x2C",
+      "note": "int32"
+    },
+    "InventoryItemDescription.Rarity": {
+      "value": "0x30",
+      "note": "inline int32 (metadata)"
+    },
+    "InventoryItemDescription.IsStackable": {
+      "value": "0x34",
+      "note": "bool"
+    },
+    "InventoryItemDescription.InventoryLines": {
+      "value": "0x58",
+      "note": "int32"
+    },
+    "InventoryItemDescriptions.StaticItemEnum": {
+      "value": "0x00",
+      "note": ""
+    },
+    "InventoryItemDescriptions.StaticCash1": {
+      "value": "0xA0",
+      "note": ""
+    },
+    "Rarity.NoRare": {
+      "value": "0",
+      "note": ""
+    },
+    "Rarity.Common": {
+      "value": "1",
+      "note": ""
+    },
+    "Rarity.Uncommon": {
+      "value": "2",
+      "note": ""
+    },
+    "Rarity.Rare": {
+      "value": "3",
+      "note": ""
+    },
+    "Rarity.Epic": {
+      "value": "4",
+      "note": ""
+    },
+    "Rarity.Legendary": {
+      "value": "5",
+      "note": ""
+    },
+    "Rarity.Exotic": {
+      "value": "6",
+      "note": ""
+    },
+    "ItemInHandsModel.Current": {
+      "value": "0x10",
+      "note": "IInventoryItemModel*"
+    },
+    "EquipItemModel.Data": {
+      "value": "0x10",
+      "note": "wrapper holding item-definition ref"
+    },
+    "InVehicleModel.EntityId": {
+      "value": "0x10",
+      "note": "wrapper"
+    },
+    "InVehicleModel.SeatSlot": {
+      "value": "0x18",
+      "note": "wrapper"
+    },
+    "InVehicleModel.VehicleType": {
+      "value": "0x20",
+      "note": "wrapper"
+    },
+    "VehicleSeatData.Occupied": {
+      "value": "0x20",
+      "note": "wrapper"
+    },
+    "VehicleSeatData.EntityId": {
+      "value": "0x28",
+      "note": "wrapper"
+    },
+    "WorldEntitiesModel.NotSpawnedBattleCharacters": {
+      "value": "0x480",
+      "note": ""
+    },
+    "WorldEntitiesModel.BattleCharacters": {
+      "value": "0x488",
+      "note": ""
+    },
+    "WorldEntitiesModel.Containers": {
+      "value": "0x490",
+      "note": ""
+    },
+    "WorldEntitiesModel.AccessEntities": {
+      "value": "0x498",
+      "note": ""
+    },
+    "WorldEntitiesModel.SecurityAlarms": {
+      "value": "0x5E0",
+      "note": ""
+    },
+    "WorldEntitiesModel.DroppedLootBags": {
+      "value": "0x4A0",
+      "note": "old \"Loots\""
+    },
+    "WorldEntitiesModel.Loots": {
+      "value": "0x4A0",
+      "note": ""
+    },
+    "WorldEntitiesModel.VehicleLoots": {
+      "value": "0x4A8",
+      "note": ""
+    },
+    "WorldEntitiesModel.Doors": {
+      "value": "0x4B0",
+      "note": ""
+    },
+    "WorldEntitiesModel.Vehicles": {
+      "value": "0x4C0",
+      "note": ""
+    },
+    "WorldEntitiesModel.Cars": {
+      "value": "0x4C8",
+      "note": ""
+    },
+    "WorldEntitiesModel.Helicopters": {
+      "value": "0x4D0",
+      "note": ""
+    },
+    "WorldEntitiesModel.StaticLootObjects": {
+      "value": "0x4F0",
+      "note": ""
+    },
+    "WorldEntitiesModel.RandomLootObjects": {
+      "value": "0x4F8",
+      "note": ""
+    },
+    "WorldEntitiesModel.LootNodes": {
+      "value": "0x500",
+      "note": ""
+    },
+    "WorldEntitiesModel.VehicleTrunks": {
+      "value": "0x510",
+      "note": ""
+    },
+    "WorldEntitiesModel.Cargos": {
+      "value": "0x518",
+      "note": ""
+    },
+    "WorldEntitiesModel.CollectionTables": {
+      "value": "0x528",
+      "note": ""
+    },
+    "WorldEntitiesModel.SafeDoors": {
+      "value": "0x5C8",
+      "note": ""
+    },
+    "WorldEntitiesModel.StorageBoxes": {
+      "value": "0x560",
+      "note": ""
+    },
+    "WorldEntitiesModel.PlotContainers": {
+      "value": "0x578",
+      "note": ""
+    },
+    "WorldEntitiesModel.Shelvings": {
+      "value": "0x580",
+      "note": ""
+    },
+    "WorldEntitiesModel.MoneyWorkbenches": {
+      "value": "0x530",
+      "note": ""
+    },
+    "WorldEntitiesModel.Grenades": {
+      "value": "0x620",
+      "note": ""
+    },
+    "WorldEntitiesModel.SettlementCash": {
+      "value": "0x650",
+      "note": ""
+    },
+    "WorldEntitiesModel.FurnitureLoots": {
+      "value": "0x6A0",
+      "note": ""
+    },
+    "WorldEntitiesModel.BuildingLoots": {
+      "value": "0x6B8",
+      "note": ""
+    },
+    "WorldEntitiesModel.CashLootNodes": {
+      "value": "0x6E8",
+      "note": ""
+    },
+    "WorldEntitiesModel.CargoSellers": {
+      "value": "0x858",
+      "note": ""
+    },
+    "WorldEntitiesModel.BarterTraders": {
+      "value": "0x8A8",
+      "note": ""
+    },
+    "WorldEntitiesModel.FirstAidCabinetModels": {
+      "value": "0x710",
+      "note": ""
+    },
+    "WorldEntitiesModel.CryptoWorkbenchesPublic": {
+      "value": "0x758",
+      "note": ""
+    },
+    "WorldEntitiesModel.PlotLoots": {
+      "value": "0x770",
+      "note": ""
+    },
+    "WorldEntitiesModel.LocationSecurityAlarms": {
+      "value": "0x7B0",
+      "note": "direct 0x320"
+    },
+    "WorldEntitiesModel.SecurityPanels": {
+      "value": "0x508",
+      "note": ""
+    },
+    "WorldEntitiesModel.CryptoWorkbenchesRO": {
+      "value": "0x758",
+      "note": ""
+    },
+    "WorldEntitiesModel.CargoOpenWorkbenches": {
+      "value": "0x538",
+      "note": "direct 0xE0"
+    },
+    "WorldEntitiesModel.CargoExchangeWorkbenches": {
+      "value": "0x548",
+      "note": "direct 0xF0"
+    },
+    "WorldEntitiesModel.CargoProductionWorkbenches": {
+      "value": "0x740",
+      "note": "direct 0x2C0"
+    },
+    "WorldEntitiesModel.CargoChargeWorkbenches": {
+      "value": "0x750",
+      "note": "direct 0x2D0"
+    },
+    "WorldEntitiesModel.ArchitectTables": {
+      "value": "0x768",
+      "note": "direct 0x2E8"
+    },
+    "WorldEntitiesModel.Buyers": {
+      "value": "0x720",
+      "note": ""
+    },
+    "WorldEntitiesModel.CharacterLaunderers": {
+      "value": "0x8B0",
+      "note": "direct 0x458"
+    },
+    "WorldEntitiesModel.CashWithdrawal": {
+      "value": "0x8B8",
+      "note": "direct 0x460"
+    },
+    "WorldEntitiesModel.BankManagers": {
+      "value": "0x8C0",
+      "note": "direct 0x468"
+    },
+    "WorldEntitiesModel.InteractEntities": {
+      "value": "0x5B8",
+      "note": ""
+    },
+    "WorldEntitiesModel.UnlockEntities": {
+      "value": "0x5A0",
+      "note": ""
+    },
+    "WorldEntitiesModel.BreachEntities": {
+      "value": "0x5A8",
+      "note": ""
+    },
+    "WorldEntitiesModel.LocationDoors": {
+      "value": "0x690",
+      "note": "direct 0x210"
+    },
+    "WorldEntitiesModel.SafeDoorsRO": {
+      "value": "0x5C8",
+      "note": ""
+    },
+    "WorldEntitiesModel.DefenseBlockPublicModels": {
+      "value": "0x6F8",
+      "note": ""
+    },
+    "WorldEntitiesModel.HideObjects": {
+      "value": "0x588",
+      "note": ""
+    },
+    "HideObjectModel.EntityId": {
+      "value": "0x10",
+      "note": "int, -1 if empty"
+    },
+    "HideObjectModel.Description": {
+      "value": "0x18",
+      "note": "LocationHideObjectDescription"
+    },
+    "DefenseBlockPublicModel.DescriptionModel": {
+      "value": "0x10",
+      "note": ""
+    },
+    "DefenseBlockPublicModel.RaidLockTs": {
+      "value": "0x18",
+      "note": "IPrimitiveModel<long>"
+    },
+    "DefenseBlockPublicModel.IsRaided": {
+      "value": "0x20",
+      "note": "IPrimitiveModel<bool>"
+    },
+    "DefenseBlockPublicModel.IsSlotsEmpty": {
+      "value": "0x28",
+      "note": "IPrimitiveModel<bool>"
+    },
+    "PlotModel._data": {
+      "value": "0x10",
+      "note": ""
+    },
+    "PlotModel.Id": {
+      "value": "0x18",
+      "note": ""
+    },
+    "PlotModel.PlotSlotDescription": {
+      "value": "0x20",
+      "note": ""
+    },
+    "PlotModel.PlotDescription": {
+      "value": "0x28",
+      "note": ""
+    },
+    "PlotModel.MainBuilding": {
+      "value": "0x58",
+      "note": ""
+    },
+    "PlotModel.CompoundWall": {
+      "value": "0x68",
+      "note": ""
+    },
+    "PlotModel.Outbuildings": {
+      "value": "0x78",
+      "note": "Dictionary<OutbuildingDescription, OutbuildingModel>"
+    },
+    "PlotDescription.Position": {
+      "value": "0x10",
+      "note": "inline Vector3"
+    },
+    "PlotDescription.Orientation": {
+      "value": "0x1C",
+      "note": "inline Quaternion"
+    },
+    "PlotData.OwnerPublicId": {
+      "value": "0x28",
+      "note": ""
+    },
+    "PlotData.MainBuildingSlot": {
+      "value": "0x40",
+      "note": ""
+    },
+    "PlotData.CompoundWallSlot": {
+      "value": "0x48",
+      "note": ""
+    },
+    "PlotData.OutbuildingSlots": {
+      "value": "0x50",
+      "note": ""
+    },
+    "PlotData.MainBuilding": {
+      "value": "0x58",
+      "note": ""
+    },
+    "PlotData.Outbuildings": {
+      "value": "0x60",
+      "note": ""
+    },
+    "PlotData.CompoundWall": {
+      "value": "0x68",
+      "note": ""
+    },
+    "SettlementPlotCommonPartData.SpotIndex": {
+      "value": "0x20",
+      "note": ""
+    },
+    "SettlementPlotCommonPartData.IsLocked": {
+      "value": "0x28",
+      "note": ""
+    },
+    "SettlementPlotCommonPartData.OwnerPublicId": {
+      "value": "0x38",
+      "note": ""
+    },
+    "SettlementPlotCommonPartData.OwnerNickname": {
+      "value": "0x40",
+      "note": "wrapper string"
+    },
+    "SettlementPlotCommonPartData.OwnerClanId": {
+      "value": "0x48",
+      "note": ""
+    },
+    "SettlementPlotCommonPartData.OwnerClanName": {
+      "value": "0x50",
+      "note": "wrapper string"
+    },
+    "SettlementPlotCommonPartData.OwnerClanTag": {
+      "value": "0x58",
+      "note": "wrapper string"
+    },
+    "PlotSlotModel.MainBuildingSlot": {
+      "value": "0x10",
+      "note": ""
+    },
+    "PlotSlotModel.CompoundWallSlot": {
+      "value": "0x18",
+      "note": ""
+    },
+    "PlotSlotModel.OutbuildingSlots": {
+      "value": "0x20",
+      "note": ""
+    },
+    "PlotSlotModel._commonPartData": {
+      "value": "0x30",
+      "note": ""
+    },
+    "PlotSlotModel._clientPartData": {
+      "value": "0x38",
+      "note": ""
+    },
+    "PlotSlotModel.PlotSlotDescription": {
+      "value": "0x40",
+      "note": ""
+    },
+    "PlotEntityModel.ServerModel": {
+      "value": "0x18",
+      "note": "PlotModel"
+    },
+    "PlotEntityModel.PlotSlotModel": {
+      "value": "0x20",
+      "note": ""
+    },
+    "MainBuildingModel.DescriptionModel": {
+      "value": "0x10",
+      "note": ""
+    },
+    "MainBuildingModel.StorageSlots": {
+      "value": "0x38",
+      "note": ""
+    },
+    "MainBuildingModel.Storages": {
+      "value": "0x40",
+      "note": ""
+    },
+    "MainBuildingModel.ShelvingSlots": {
+      "value": "0x48",
+      "note": ""
+    },
+    "MainBuildingModel.Shelvings": {
+      "value": "0x50",
+      "note": ""
+    },
+    "MainBuildingModel.MoneyWorkbench": {
+      "value": "0x60",
+      "note": ""
+    },
+    "MainBuildingModel.Doors": {
+      "value": "0x80",
+      "note": "Dict<slot, BuilderDoorModel>"
+    },
+    "MainBuildingModel.DefenseBlockPublicModel": {
+      "value": "0xA8",
+      "note": ""
+    },
+    "MainBuildingModel.CargoOpenWorkbenches": {
+      "value": "0xC0",
+      "note": ""
+    },
+    "MainBuildingModel.CargoExchangeWorkbenches": {
+      "value": "0xC8",
+      "note": ""
+    },
+    "MainBuildingModel.LaunderingCableModel": {
+      "value": "0xD0",
+      "note": ""
+    },
+    "OutbuildingModel.DescriptionModel": {
+      "value": "0x10",
+      "note": ""
+    },
+    "OutbuildingModel.StorageSlots": {
+      "value": "0x48",
+      "note": ""
+    },
+    "OutbuildingModel.Storages": {
+      "value": "0x50",
+      "note": ""
+    },
+    "OutbuildingModel.ShelvingSlots": {
+      "value": "0x58",
+      "note": ""
+    },
+    "OutbuildingModel.Shelvings": {
+      "value": "0x60",
+      "note": ""
+    },
+    "OutbuildingModel.Doors": {
+      "value": "0x80",
+      "note": "Dict<slot, BuilderDoorModel>"
+    },
+    "OutbuildingModel.DefenseBlockPublicModel": {
+      "value": "0x98",
+      "note": ""
+    },
+    "OutbuildingModel.CargoOpenWorkbenches": {
+      "value": "0xB0",
+      "note": ""
+    },
+    "OutbuildingModel.CargoExchangeWorkbenches": {
+      "value": "0xB8",
+      "note": ""
+    },
+    "OutbuildingModel.CryptoWorkbenchModels": {
+      "value": "0xC0",
+      "note": ""
+    },
+    "OutbuildingModel.CargoProductionWorkbenches": {
+      "value": "0xC8",
+      "note": ""
+    },
+    "OutbuildingModel.CargoChargeWorkbenches": {
+      "value": "0xD0",
+      "note": ""
+    },
+    "CompoundWallModel.DescriptionModel": {
+      "value": "0x10",
+      "note": ""
+    },
+    "CompoundWallModel.Doors": {
+      "value": "0x28",
+      "note": "Dict<slot, BuilderDoorModel>"
+    },
+    "CompoundWallModel.DefenseBlockPublicModel": {
+      "value": "0x58",
+      "note": ""
+    },
+    "DescriptionModelT.Value": {
+      "value": "0x10",
+      "note": "T* (the description ref)"
+    },
+    "IdentifiedBase.Id": {
+      "value": "0x10",
+      "note": "System.String"
+    },
+    "IdentifiedBase.Index": {
+      "value": "0x18",
+      "note": "int32"
+    },
+    "DoorModelOffset.State": {
+      "value": "0x30",
+      "note": "DoorStateModel"
+    },
+    "DoorStateModelOffset._state": {
+      "value": "0x10",
+      "note": "IPrimitiveData<DoorStateDescription>"
+    },
+    "ContainerModel.Id": {
+      "value": "0x10",
+      "note": ""
+    },
+    "ContainerModel.Description": {
+      "value": "0x18",
+      "note": "LocationContainerDescription*"
+    },
+    "ContainerModel.Position": {
+      "value": "0x28",
+      "note": "PositionModel*; xyz at +0x10"
+    },
+    "ContainerModel.IsEmpty": {
+      "value": "0x38",
+      "note": "bool primitive wrapper"
+    },
+    "LootModel.Id": {
+      "value": "0x10",
+      "note": ""
+    },
+    "LootModel.Transform": {
+      "value": "0x20",
+      "note": "TransformModel*"
+    },
+    "TransformModel.X": {
+      "value": "0x10",
+      "note": "scalar position wrapper/float"
+    },
+    "TransformModel.Y": {
+      "value": "0x18",
+      "note": ""
+    },
+    "TransformModel.Z": {
+      "value": "0x20",
+      "note": ""
+    },
+    "StaticLootObjectModel.Description": {
+      "value": "0x18",
+      "note": "V3 position at +0x30"
+    },
+    "StaticLootObjectDescription.LootItemFunc": {
+      "value": "0x28",
+      "note": "Func<LootObjectItemDescription> delegate"
+    },
+    "RandomLootObjectModel.Item": {
+      "value": "0x18",
+      "note": "IPrimitiveData<LootObjectItemDescription>"
+    },
+    "RandomLootObjectModel.Description": {
+      "value": "0x20",
+      "note": "V3 position at +0x24"
+    },
+    "VehicleModel.Transform": {
+      "value": "0x28",
+      "note": ""
+    },
+    "VehicleModel.Description": {
+      "value": "0x118",
+      "note": ""
+    },
+    "VehicleTransformModel.Position": {
+      "value": "0x10",
+      "note": "primitive<Vector3> wrapper"
+    },
+    "CarModel.Transform": {
+      "value": "0xC0",
+      "note": ""
+    },
+    "CarModel.Description": {
+      "value": "0x78",
+      "note": ""
+    },
+    "HelicopterModel.Transform": {
+      "value": "0x70",
+      "note": ""
+    },
+    "HelicopterModel.Description": {
+      "value": "0x48",
+      "note": ""
+    },
+    "GrenadeModel.Description": {
+      "value": "0x18",
+      "note": ""
+    },
+    "GrenadeModel.Transform": {
+      "value": "0x30",
+      "note": "GrenadeTransformModel*"
+    },
+    "GrenadeTransformModel.Position": {
+      "value": "0x18",
+      "note": "inline V3"
+    },
+    "LootNodeModel.Description": {
+      "value": "0x10",
+      "note": ""
+    },
+    "LootNodeModel.DescriptionPosition": {
+      "value": "0x38",
+      "note": ""
+    },
+    "SafeDoorModel.Description": {
+      "value": "0x28",
+      "note": ""
+    },
+    "SafeDoorModel.DescriptionPosition": {
+      "value": "0x14",
+      "note": ""
+    },
+    "StorageBoxModel.DescriptionModel": {
+      "value": "0x20",
+      "note": ""
+    },
+    "StorageBoxModel.DescriptionPosition": {
+      "value": "0x34",
+      "note": ""
+    },
+    "ShelvingModel.DescriptionModel": {
+      "value": "0x18",
+      "note": ""
+    },
+    "ShelvingModel.DescriptionPosition": {
+      "value": "0x20",
+      "note": ""
+    },
+    "CollectionTableModel.DescriptionModel": {
+      "value": "0x10",
+      "note": ""
+    },
+    "CollectionTableModel.DescValue": {
+      "value": "0x10",
+      "note": "LocationCollectionTableDescription"
+    },
+    "CollectionTableModel.Position": {
+      "value": "0x20",
+      "note": "Vector3"
+    },
+    "CollectionTableModel.Orientation": {
+      "value": "0x2C",
+      "note": "Vector3"
+    },
+    "CollectionTableModel.DescriptionPosition": {
+      "value": "0x20",
+      "note": ""
+    },
+    "CollectionTableModel.RewardModel": {
+      "value": "0x30",
+      "note": ""
+    },
+    "PlotContainerModel.Description": {
+      "value": "0x10",
+      "note": ""
+    },
+    "PlotContainerModel.DescriptionPosition": {
+      "value": "0x50",
+      "note": ""
+    },
+    "CashLootNodeModel.CashAmountData": {
+      "value": "0x10",
+      "note": "CashAmountData -> +0x18 _value"
+    },
+    "CashLootNodeModel.Description": {
+      "value": "0x18",
+      "note": "LocationCashLootNodeDescription"
+    },
+    "CashLootNodeModel.DescriptionPosition": {
+      "value": "0x24",
+      "note": ""
+    },
+    "CashLootNodeModel.Position": {
+      "value": "0x24",
+      "note": ""
+    },
+    "SettlementCashModel.Data": {
+      "value": "0x10",
+      "note": "SettlementCashPublicData"
+    },
+    "SettlementCashModel.Description": {
+      "value": "0x18",
+      "note": "LocationSettlementCashDescription"
+    },
+    "SettlementCashModel.DescriptionPosition": {
+      "value": "0x1C",
+      "note": ""
+    },
+    "SettlementCashModel.EntityId": {
+      "value": "0x10",
+      "note": "int32"
+    },
+    "SettlementCashModel.TaxEntityId": {
+      "value": "0x14",
+      "note": "int32"
+    },
+    "SettlementCashModel.ConquestEntityId": {
+      "value": "0x18",
+      "note": "int32"
+    },
+    "SettlementCashModel.CashPoint": {
+      "value": "0x1C",
+      "note": "Vector3"
+    },
+    "SettlementCashModel.TaxPoint": {
+      "value": "0x28",
+      "note": "Vector3"
+    },
+    "SettlementCashModel.ConquestPoint": {
+      "value": "0x34",
+      "note": "Vector3"
+    },
+    "SettlementCashPublicData.TaxCashAmount": {
+      "value": "0x28",
+      "note": "IntData -> +0x18 _value"
+    },
+    "SettlementCashPublicData.CashAmount": {
+      "value": "0x50",
+      "note": "IntData -> +0x18 _value"
+    },
+    "MoneyWorkbenchModel.Data": {
+      "value": "0x10",
+      "note": "MoneyWorkbenchData"
+    },
+    "MoneyWorkbenchModel.DescriptionModel": {
+      "value": "0x20",
+      "note": "DescriptionModel<LocationMoneyWorkbenchDescription>"
+    },
+    "MoneyWorkbenchModel.DescValue": {
+      "value": "0x10",
+      "note": "LocationMoneyWorkbenchDescription"
+    },
+    "MoneyWorkbenchModel.Position": {
+      "value": "0x20",
+      "note": "Vector3"
+    },
+    "MoneyWorkbenchModel.Orientation": {
+      "value": "0x2C",
+      "note": "Vector3"
+    },
+    "MoneyWorkbenchModel.DescriptionPosition": {
+      "value": "0x20",
+      "note": ""
+    },
+    "MoneyWorkbenchData.DirtyAmount": {
+      "value": "0x20",
+      "note": "CashAmountData -> +0x18 _value"
+    },
+    "MoneyWorkbenchData.CleanAmount": {
+      "value": "0x28",
+      "note": "CashAmountData -> +0x18 _value"
+    },
+    "CashAmountData.Value": {
+      "value": "0x18",
+      "note": "int32"
+    },
+    "DroppedBagModel.Transform": {
+      "value": "0x20",
+      "note": ""
+    },
+    "DroppedBagModel.InteractPosition": {
+      "value": "0x28",
+      "note": ""
+    },
+    "DroppedBagModel.BagDescription": {
+      "value": "0x30",
+      "note": "IPrimitiveModel<CharacterBagDescription>"
+    },
+    "DroppedBagModel.Role": {
+      "value": "0x38",
+      "note": "IPrimitiveModel<PlayerRoleDescription>"
+    },
+    "VehicleLootModel.Transform": {
+      "value": "0x20",
+      "note": ""
+    },
+    "VehicleLootModel.InteractPosition": {
+      "value": "0x28",
+      "note": ""
+    },
+    "VehicleLootModel.HasCargo": {
+      "value": "0x38",
+      "note": "IPrimitiveModel<bool>"
+    },
+    "CargoModel.Transform": {
+      "value": "0x30",
+      "note": ""
+    },
+    "CargoModel.InteractPosition": {
+      "value": "0x38",
+      "note": ""
+    },
+    "PlotLootModel.Position": {
+      "value": "0x18",
+      "note": ""
+    },
+    "FurnitureLootModel.Position": {
+      "value": "0x18",
+      "note": ""
+    },
+    "BuildingLootModel.Position": {
+      "value": "0x18",
+      "note": ""
+    },
+    "WeaponReloadModel.State": {
+      "value": "0x10",
+      "note": "ReferenceData -> +0x18 non-null when reloading"
+    },
+    "WeaponReloadModel.EndTs": {
+      "value": "0x18",
+      "note": "TimestampData (+0x18 i64)"
+    },
+    "KnockdownModel.EndTs": {
+      "value": "0x10",
+      "note": "TimestampData (+0x18 i64)"
+    },
+    "KnockdownModel.IsKnockedForward": {
+      "value": "0x18",
+      "note": "BoolData (+0x18 u8)"
+    },
+    "KnockdownLeaveStateModel.IsActive": {
+      "value": "0x10",
+      "note": "bool (plain stored field)"
+    },
+    "CoinsByDataModel.Data": {
+      "value": "0x10",
+      "note": "IntData (+0x18 i32)"
+    },
+    "CoinsByDataModel.Value": {
+      "value": "0x18",
+      "note": ""
+    },
+    "RobberInventoryCostModel.CharacterInventory": {
+      "value": "0x10",
+      "note": ""
+    },
+    "RobberInventoryCostModel.VehicleInventory": {
+      "value": "0x14",
+      "note": ""
+    },
+    "RobberInventoryCostModel.CharacterEquip": {
+      "value": "0x18",
+      "note": ""
+    },
+    "RobberInventoryCostModel.CharacterInventoryCash": {
+      "value": "0x1C",
+      "note": ""
+    },
+    "RobberInventoryCostModel.CharacterInventoryItems": {
+      "value": "0x20",
+      "note": ""
+    },
+    "RobberInventoryCostModel.VehicleInventoryCash": {
+      "value": "0x24",
+      "note": ""
+    },
+    "RobberInventoryCostModel.VehicleInventoryItems": {
+      "value": "0x28",
+      "note": ""
+    },
+    "EquipSlotsModel.Models": {
+      "value": "0x10",
+      "note": "Dictionary<EquipSlotDescription, EquipSlotModel>"
+    },
+    "EquipSlotsModel.SlotDescriptionId": {
+      "value": "0x10",
+      "note": ""
+    },
+    "EquipSlotsModel.ItemModel": {
+      "value": "0x18",
+      "note": ""
+    },
+    "EquipSlotsModel.DurabilityModel": {
+      "value": "0x20",
+      "note": ""
+    },
+    "PocketsModel.Slots": {
+      "value": "0x20",
+      "note": "-> +0x10 Dictionary<PocketSlotDescription, PocketSlotModel>"
+    },
+    "PocketsModel.Models": {
+      "value": "0x10",
+      "note": ""
+    },
+    "PocketsModel.ItemModel": {
+      "value": "0x18",
+      "note": ""
+    },
+    "PocketsModel.StackModel": {
+      "value": "0x20",
+      "note": ""
+    },
+    "InitArmorModel.HasArmor": {
+      "value": "0x10",
+      "note": "BoolData (+0x18)"
+    },
+    "InitArmorModel.Amount": {
+      "value": "0x18",
+      "note": "IntData (+0x18)"
+    },
+    "StaminaModel.Amount": {
+      "value": "0x18",
+      "note": "IntData (+0x18)"
+    },
+    "StaminaModel.DecreaseDirection": {
+      "value": "0x20",
+      "note": "BoolData (+0x18)"
+    },
+    "StaminaModel.Config": {
+      "value": "0x28",
+      "note": "BattleCharacterStaminaConfig"
+    },
+    "StaminaModel.ConfigWaste": {
+      "value": "0x10",
+      "note": "float"
+    },
+    "StaminaModel.ConfigRecovery": {
+      "value": "0x14",
+      "note": "float"
+    },
+    "BattleCharacterConfig.SprintCooldownTime": {
+      "value": "0x70",
+      "note": "float"
+    },
+    "BattleCharacterConfig.MaxSprintAngleDot": {
+      "value": "0x78",
+      "note": "float"
+    },
+    "BattleCharacterConfig.EmptyHandsCharacterSpeed": {
+      "value": "0x90",
+      "note": ""
+    },
+    "BattleCharacterConfig.CargoCharacterSpeed": {
+      "value": "0x98",
+      "note": ""
+    },
+    "SprintModel.TransitionTime": {
+      "value": "0x28",
+      "note": "float"
+    },
+    "SprintModel.CooldownTime": {
+      "value": "0x30",
+      "note": "float"
+    },
+    "CrouchModel.TransitionTime": {
+      "value": "0x20",
+      "note": "float"
+    },
+    "InventoryProgressItemModel.Progress": {
+      "value": "0x10",
+      "note": "float"
+    },
+    "InventoryProgressItemModel.ReloadEndTs": {
+      "value": "0x18",
+      "note": "i64"
+    },
+    "InventoryIntentionModel.Now": {
+      "value": "0xA0",
+      "note": "SetNow -> +0x10 i64 _time (ms)"
+    },
+    "InventoryIntentionModel.TimeMs": {
+      "value": "0x10",
+      "note": ""
+    },
+    "ProlongedInteractionDialogModel.Progress": {
+      "value": "0x18",
+      "note": "float"
+    },
+    "ProlongedInteractionModel.EndTs": {
+      "value": "0x18",
+      "note": "TimestampData (+0x18 i64)"
+    },
+    "DelayedUseActionModel.StartTs": {
+      "value": "0x18",
+      "note": "float"
+    },
+    "DelayedUseActionModel.EndTs": {
+      "value": "0x28",
+      "note": "float"
+    },
+    "AutoLootAfterBreakModel.AutoLootEndTs": {
+      "value": "0x28",
+      "note": "float"
+    },
+    "InventoryRevealViewDescriptions.Items": {
+      "value": "0x10",
+      "note": "List<Pair> _items"
+    },
+    "InventoryRevealViewDescriptions.Size": {
+      "value": "0x18",
+      "note": "int _size"
+    },
+    "InventoryRevealViewDescriptions.Data": {
+      "value": "0x20",
+      "note": "array base"
+    },
+    "InventoryRevealViewDescriptions.Stride": {
+      "value": "0x18",
+      "note": ""
+    },
+    "InventoryRevealViewDescriptions.PairDesc": {
+      "value": "0x10",
+      "note": "Pair -> Description"
+    },
+    "InventoryRevealViewDescriptions.ScanTime": {
+      "value": "0x58",
+      "note": "Description.TimeToOneCellBorder (f32)"
+    },
+    "InventoryRevealViewDescriptions.ShineView": {
+      "value": "0x18",
+      "note": "Description -> ShineView"
+    },
+    "InventoryRevealViewDescriptions.ShineDuration": {
+      "value": "0x28",
+      "note": "ShineView.Duration (f32)"
+    },
+    "InventoryRevealViewDescriptions.IconView": {
+      "value": "0x50",
+      "note": "Description -> IconView"
+    },
+    "InventoryRevealViewDescriptions.IconDuration": {
+      "value": "0x18",
+      "note": "IconView.Duration (f32)"
+    },
+    "RadiusInteractEntityModel.PositionModel": {
+      "value": "0x10",
+      "note": "XYZ at +0x10..+0x18"
+    },
+    "SecurityAlarmModel.AlarmTs": {
+      "value": "0x10",
+      "note": "TimestampData (+0x18 i64)"
+    },
+    "SecurityAlarmModel.IsAlarm": {
+      "value": "0x18",
+      "note": "BoolData (+0x18 u8)"
+    },
+    "SecurityAlarmModel.IsHacked": {
+      "value": "0x20",
+      "note": "BoolData (+0x18 u8)"
+    },
+    "SecurityAlarmModel.Description": {
+      "value": "0x28",
+      "note": ""
+    },
+    "SecurityAlarmModel.DescEntityId": {
+      "value": "0x20",
+      "note": "LocationSecurityAlarmDescription"
+    },
+    "SecurityPanelModel.IsHacked": {
+      "value": "0x10",
+      "note": "BoolData (+0x18 u8)"
+    },
+    "SecurityPanelModel.Description": {
+      "value": "0x18",
+      "note": "LocationPanelDescription"
+    },
+    "SecurityPanelModel.DescPos": {
+      "value": "0x30",
+      "note": "Vector3"
+    },
+    "WorkbenchWorldModels.CryptoIsActive": {
+      "value": "0x20",
+      "note": "Primitive<bool>"
+    },
+    "WorkbenchWorldModels.CryptoDescription": {
+      "value": "0x30",
+      "note": ""
+    },
+    "WorkbenchWorldModels.CargoOpenDescription": {
+      "value": "0x18",
+      "note": "InteractPoint at +0x38"
+    },
+    "WorkbenchWorldModels.CargoOpenInteractPoint": {
+      "value": "0x38",
+      "note": ""
+    },
+    "WorkbenchWorldModels.ArchitectDescription": {
+      "value": "0x10",
+      "note": "Position at +0x14"
+    },
+    "WorkbenchWorldModels.ArchitectDescPos": {
+      "value": "0x14",
+      "note": ""
+    },
+    "TraderDescriptions.CargoSellerPos": {
+      "value": "0x28",
+      "note": "LocationCargoSellerDescription"
+    },
+    "TraderDescriptions.BarterTraderPos": {
+      "value": "0x30",
+      "note": "LocationBarterTraderDescription"
+    },
+    "TraderDescriptions.BuyerDescription": {
+      "value": "0x18",
+      "note": "BuyerModel -> Desc -> +0x2C"
+    },
+    "TraderDescriptions.BuyerDescPos": {
+      "value": "0x2C",
+      "note": ""
+    },
+    "TraderDescriptions.LaundererInteract": {
+      "value": "0x24",
+      "note": "LocationCharacterLaunderingDescription"
+    },
+    "TraderDescriptions.CashWithdrawalPoint": {
+      "value": "0x1C",
+      "note": "LocationCashWithdrawalDescription"
+    },
+    "TraderDescriptions.BankManagerPoint": {
+      "value": "0x18",
+      "note": "LocationBankManagerDescription"
+    },
+    "AccessEntityModel.InteractPositionModel": {
+      "value": "0x20",
+      "note": "XYZ at +0x10"
+    },
+    "AccessEntityModel.PositionModel": {
+      "value": "0x28",
+      "note": "XYZ at +0x10"
+    },
+    "AccessEntityModel.AccessStateModel": {
+      "value": "0x30",
+      "note": ""
+    },
+    "AccessEntityModel.AccessGranted": {
+      "value": "0x18",
+      "note": "BoolData (+0x18 u8)"
+    },
+    "DoorModel.State": {
+      "value": "0x30",
+      "note": "DoorStateModel -> 0x10 RefData -> 0x18 Desc -> 0x10 Id"
+    },
+    "DoorModel.Position": {
+      "value": "0x38",
+      "note": "PositionModel (XYZ +0x10)"
+    },
+    "DoorModel.OpenCloseRequest": {
+      "value": "0x48",
+      "note": ""
+    },
+    "DoorModel.StateChangeCooldown": {
+      "value": "0x58",
+      "note": "+0x10 TimestampData (+0x18 i64)"
+    },
+    "LocationDoorModel.UnlockState": {
+      "value": "0x28",
+      "note": "ReferenceData -> +0x18 -> +0x10 Id (\"locked\"/\"unlocked\")"
+    },
+    "LocationDoorModel.Description": {
+      "value": "0x30",
+      "note": "LocationDoorDescription"
+    },
+    "LocationDoorModel.DescWorldPos": {
+      "value": "0x30",
+      "note": "Vector3"
+    },
+    "LocationDoorModel.InnerDoorModel": {
+      "value": "0x38",
+      "note": ""
+    },
+    "TimedEntityModels.UnlockTime": {
+      "value": "0x18",
+      "note": "UnlockEntityModel (i64 ms)"
+    },
+    "TimedEntityModels.CastTime": {
+      "value": "0x18",
+      "note": "BreachEntityModel (i64 ms)"
+    },
+    "SetInventoryItemCheatMessage.Rva": {
+      "value": "0x049C5E60",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.SlotSource": {
+      "value": "0x20",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.InventorySlot": {
+      "value": "0x28",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.EquipSlot": {
+      "value": "0x30",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.PocketSlot": {
+      "value": "0x38",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.Item": {
+      "value": "0x40",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.Count": {
+      "value": "0x48",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.Ammo": {
+      "value": "0x50",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.Durability": {
+      "value": "0x58",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.CumulativePoints": {
+      "value": "0x60",
+      "note": ""
+    },
+    "SetInventoryItemCheatMessage.EntityId": {
+      "value": "0x68",
+      "note": ""
+    },
+    "CheatFillExternalInventoryMessage.Rva": {
+      "value": "0x049B0A60",
+      "note": ""
+    },
+    "CheatFillExternalInventoryMessage.Item": {
+      "value": "0x28",
+      "note": ""
+    },
+    "CheatAddCoinsMessage.Rva": {
+      "value": "0x049823E0",
+      "note": ""
+    },
+    "CheatAddCoinsMessage.Amount": {
+      "value": "0x20",
+      "note": ""
+    },
+    "Read.ScatterFlags": {
+      "value": "0x121",
+      "note": ""
+    },
+    "Read.RefreshTlbPartial": {
+      "value": "0x2001000400000000ull",
+      "note": ""
+    },
+    "Read.RefreshTlbFull": {
+      "value": "0x2001080000000000ull",
+      "note": ""
+    },
+    "Read.RefreshMemory": {
+      "value": "0x2001100000000000ull",
+      "note": ""
+    },
+    "Read.RefreshSpecificProcess": {
+      "value": "0x2002000300000000ull",
+      "note": ""
+    },
+    "Read.PartialRefreshIntervalMs": {
+      "value": "250",
+      "note": ""
+    },
+    "Read.RecoveryRefreshMinMs": {
+      "value": "500",
+      "note": ""
+    },
+    "Read.SceneRetryStartMs": {
+      "value": "100",
+      "note": ""
+    },
+    "Read.SceneRetryMaxMs": {
+      "value": "1000",
+      "note": ""
+    },
+    "Read.PersistentFailureMs": {
+      "value": "5000",
+      "note": ""
+    },
+    "Read.ReconnectRetryMs": {
+      "value": "2000",
+      "note": ""
+    },
+    "AccessorRva.LoadedClassTable": {
+      "value": "0x6E7360",
+      "note": ""
+    },
+    "AccessorRva.FieldsIterator": {
+      "value": "0x72BEE0",
+      "note": ""
+    },
+    "AccessorRva.MethodsIterator": {
+      "value": "0x72CAE9",
+      "note": ""
+    },
+    "AccessorRva.ClassName": {
+      "value": "0x6460",
+      "note": ""
+    },
+    "AccessorRva.ClassNamespace": {
+      "value": "0x6470",
+      "note": ""
+    },
+    "AccessorRva.StaticFields": {
+      "value": "0x2110",
+      "note": ""
+    },
+    "AccessorRva.InstanceSize": {
+      "value": "0x72C5A0",
+      "note": ""
+    },
+    "AccessorRva.ClassFlags": {
+      "value": "0x6F9590",
+      "note": ""
+    },
+    "AccessorRva.FieldOffset": {
+      "value": "0x6DD930",
+      "note": ""
+    },
+    "AccessorRva.FieldType": {
+      "value": "0x2B8210",
+      "note": ""
+    },
+    "AccessorRva.MethodToken": {
+      "value": "0x3ABE0",
+      "note": ""
+    },
+    "AccessorRva.MethodParamCount": {
+      "value": "0x6E6BB0",
+      "note": ""
+    },
+    "AccessorRva.MethodReturnType": {
+      "value": "0xCA60",
+      "note": ""
+    },
+    "AccessorRva.TypeCode": {
+      "value": "0x73E360",
+      "note": ""
+    },
+    "TypeInfo.UnityCamera": {
+      "value": "0x80F3C10",
+      "note": ""
+    },
+    "TypeInfo.BattleModel": {
+      "value": "0x81C59A0",
+      "note": ""
+    },
+    "TypeInfo.BattleEntitiesModel": {
+      "value": "0x81C2048",
+      "note": ""
+    },
+    "TypeInfo.BattleEntitiesUpdater": {
+      "value": "0x81C2510",
+      "note": ""
+    },
+    "TypeInfo.BattleCharacterEntityModel": {
+      "value": "0x81BB720",
+      "note": ""
+    },
+    "TypeInfo.PlayerEntityModel": {
+      "value": "0x81F8398",
+      "note": ""
+    },
+    "TypeInfo.BattleCameraModel": {
+      "value": "0x823C210",
+      "note": ""
+    },
+    "TypeInfo.ClientCharacterSlotsModel": {
+      "value": "0x816E270",
+      "note": ""
+    },
+    "TypeInfo.GlobalModel": {
+      "value": "0x813B310",
+      "note": ""
+    },
+    "TypeInfo.WorldEntitiesModel": {
+      "value": "0x82295C8",
+      "note": ""
+    },
+    "TypeInfo.BattleCharacterModel": {
+      "value": "0x823FFD0",
+      "note": ""
+    },
+    "TypeInfo.GameModels": {
+      "value": "0x81B8870",
+      "note": ""
+    },
+    "TypeInfo.BlindedEffect": {
+      "value": "0x81DC358",
+      "note": "new offset set"
+    }
+  }
 }
